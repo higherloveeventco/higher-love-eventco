@@ -251,30 +251,51 @@ footer{background:var(--charcoal);padding:48px 0 36px;}
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
-<nav>
-  <a class="nav-logo" href="/">Higher <span>Love</span> Event Co.</a>
-  <ul class="nav-links">
-    <li><a href="/about">About</a></li>
-    <li><a href="/reviews">Reviews</a></li>
-    <li><a href="/decor">Decor</a></li>
-    <li><a href="/blog" aria-current="page">Blog</a></li>
-    <li><a href="https://marriedunderthebridge.com">Elopements</a></li>
-    <li><a href="/faq">FAQ</a></li>
-    <li><a href="/contact" class="nav-cta">Contact</a></li>
-  </ul>
-  <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mob-menu"><span></span><span></span><span></span></button>
-</nav>
-
-<div id="mob-menu">
-  <a href="/">Home</a>
-  <a href="/about">About</a>
-  <a href="/reviews">Reviews</a>
-  <a href="/decor">Decor</a>
-  <a href="/blog">Blog</a>
-  <a href="https://marriedunderthebridge.com">Elopements</a>
-  <a href="/faq">FAQ</a>
-  <a href="/contact">Contact</a>
+<!-- SITE MENU -->
+<style>
+.hl-top{position:fixed;top:0;left:0;right:0;z-index:100;height:64px;background:#F5F0E8;border-bottom:1px solid rgba(26,26,24,.16);font-family:'Montserrat',Arial,sans-serif;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;line-height:1.3;}
+.hl-top *{box-sizing:border-box;}
+.hl-top a{text-decoration:none;border:0;letter-spacing:normal;text-transform:none;}
+.hl-top a.hl-logo{font:500 1.15rem/1.3 'Cormorant Garamond',Georgia,serif;letter-spacing:.1em;text-transform:uppercase;color:#1A1A18;white-space:nowrap;}
+.hl-logo span{color:#7A5A16;}
+.hl-links{display:flex;align-items:center;gap:2rem;}
+.hl-links a{font-size:.9rem;font-weight:500;color:#2C2C29;padding:.6rem 0;}
+.hl-links a:hover,.hl-links a[aria-current]{color:#7A5A16;text-decoration:underline;text-underline-offset:6px;}
+.hl-links a.hl-call,.hl-links a.hl-call:hover{background:#B8892A;color:#1A1A18;font-weight:600;padding:.7rem 1.2rem;text-align:center;text-decoration:none;}
+.hl-links a.hl-call:hover{background:#1A1A18;color:#F5F0E8;}
+.hl-burger{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer;}
+.hl-burger span{display:block;height:2px;background:#1A1A18;margin:5px 0;}
+.hl-top a:focus-visible,.hl-burger:focus-visible{outline:2px solid #7A5A16;outline-offset:3px;}
+@media(max-width:860px){
+.hl-burger{display:block;}
+.hl-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:.3rem;background:#F5F0E8;border-bottom:1px solid rgba(26,26,24,.16);padding:1rem 1.4rem 1.6rem;}
+.hl-links.open{display:flex;}
+.hl-links a{font-size:1.05rem;padding:.7rem 0;}
+.hl-links a.hl-call{margin-top:.6rem;padding:1rem;}
+}
+@media(max-width:600px){.hl-top{padding:0 1.4rem;}.hl-top a.hl-logo{font-size:1rem;}}
+</style>
+<div class="hl-top" role="navigation" aria-label="Main">
+  <a class="hl-logo" href="/">Higher <span>Love</span> Event Co.</a>
+  <button class="hl-burger" id="hl-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="hl-links"><span></span><span></span><span></span></button>
+  <div class="hl-links" id="hl-links">
+    <a href="/pricing">Pricing</a>
+    <a href="/decor">Decor</a>
+    <a href="/reviews">Reviews</a>
+    <a href="/about">About</a>
+    <a class="hl-call" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free call</a>
+  </div>
 </div>
+<script>
+(function(){
+  var b=document.getElementById('hl-burger'),l=document.getElementById('hl-links');
+  function set(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}
+  b.addEventListener('click',function(){set(!l.classList.contains('open'));});
+  document.addEventListener('click',function(e){if(!l.contains(e.target)&&!b.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+})();
+</script>
+<!-- END SITE MENU -->
 
 <main id="main-content">
 
@@ -458,7 +479,7 @@ footer{background:var(--charcoal);padding:48px 0 36px;}
         <p>Once you have your date and location, I take care of the rest: a reception venue that flows from your ceremony, a vendor team that fits the park&rsquo;s guidelines, guest transportation and parking, and a rain plan, because this is Portland.</p>
         <div class="cta-row">
           <a class="btn btn-gold" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5" target="_blank" rel="noopener">Schedule a discovery call</a>
-          <a class="btn btn-light" href="/#packages">See planning packages</a>
+          <a class="btn btn-light" href="/pricing">See planning packages</a>
         </div>
       </div>
 
@@ -503,7 +524,7 @@ footer{background:var(--charcoal);padding:48px 0 36px;}
   <p>Published pricing, a clear plan, and a St. Johns planner who knows Portland&rsquo;s parks. Come prepared for Reservation Day, and I&rsquo;ll take care of everything after.</p>
   <div class="cta-row">
     <a class="btn btn-gold" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5" target="_blank" rel="noopener">Schedule a discovery call</a>
-    <a class="btn btn-light" href="/#packages">See planning packages</a>
+    <a class="btn btn-light" href="/pricing">See planning packages</a>
   </div>
 </div>
 
@@ -514,8 +535,10 @@ footer{background:var(--charcoal);padding:48px 0 36px;}
     <div class="foot-simple">
       <a class="nav-logo" href="/">Higher <span style="color:var(--gold);">Love</span> Event Co.</a>
       <ul class="foot-links">
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="/about" aria-label="About Kylie and Higher Love">About</a></li>
         <li><a href="/blog" aria-label="Read the Higher Love blog">Blog</a></li>
+        <li><a href="/faq">FAQ</a></li>
         <li><a href="/wedding-budget-guide" aria-label="Portland wedding budget guide">Budget Guide</a></li>
         <li><a href="https://marriedunderthebridge.com" target="_blank" rel="noopener" aria-label="Married Under the Bridge Cathedral Park elopements">Under the Bridge</a></li>
         <li><a href="/contact" aria-label="Contact Higher Love Event Co.">Contact</a></li>
@@ -524,37 +547,6 @@ footer{background:var(--charcoal);padding:48px 0 36px;}
     <p class="foot-copy">&copy; 2026 Higher Love Event Co. &middot; St. Johns, Portland, OR &middot; Permit information is subject to change. Confirm current dates, fees, and policies with Portland Parks &amp; Recreation at portland.gov/parks/wedding or 503-823-2525. Last reviewed October 19, 2026.</p>
   </div>
 </footer>
-
-<script>
-(function(){
-  var menu = document.getElementById("mob-menu");
-  var btn  = document.getElementById("hamburger");
-
-  function setMenu(open){
-    menu.classList.toggle("open", open);
-    btn.classList.toggle("open", open);
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-  }
-
-  btn.addEventListener("click", function(e){
-    e.stopPropagation();
-    setMenu(!menu.classList.contains("open"));
-  });
-
-  menu.addEventListener("click", function(e){
-    if(e.target.closest("a")) setMenu(false);
-  });
-
-  document.addEventListener("click", function(e){
-    if(menu.classList.contains("open") && !menu.contains(e.target) && !btn.contains(e.target)) setMenu(false);
-  });
-
-  document.addEventListener("keydown", function(e){
-    if(e.key === "Escape" && menu.classList.contains("open")){ setMenu(false); btn.focus(); }
-  });
-})();
-</script>
 
 </body>
 </html>

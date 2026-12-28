@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
 <title>Message Received | Higher Love Event Co.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,40 +54,62 @@ footer a{color:rgba(255,255,255,0.3);}
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <a href="/" class="nav-logo">Higher <span>Love</span> Event Co.</a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/reviews">Reviews</a>
-      <a href="/decor">Decor</a>
-      <a href="/blog">Blog</a>
-      <a href="/contact">Contact</a>
-      <a href="/reserve" class="nav-book">Reserve</a>
-    </div>
+<!-- SITE MENU -->
+<style>
+.hl-top{position:sticky;top:0;left:0;right:0;z-index:100;height:64px;background:#F5F0E8;border-bottom:1px solid rgba(26,26,24,.16);font-family:'Montserrat',Arial,sans-serif;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;line-height:1.3;}
+.hl-top *{box-sizing:border-box;}
+.hl-top a{text-decoration:none;border:0;letter-spacing:normal;text-transform:none;}
+.hl-top a.hl-logo{font:500 1.15rem/1.3 'Cormorant Garamond',Georgia,serif;letter-spacing:.1em;text-transform:uppercase;color:#1A1A18;white-space:nowrap;}
+.hl-logo span{color:#7A5A16;}
+.hl-links{display:flex;align-items:center;gap:2rem;}
+.hl-links a{font-size:.9rem;font-weight:500;color:#2C2C29;padding:.6rem 0;}
+.hl-links a:hover,.hl-links a[aria-current]{color:#7A5A16;text-decoration:underline;text-underline-offset:6px;}
+.hl-links a.hl-call,.hl-links a.hl-call:hover{background:#B8892A;color:#1A1A18;font-weight:600;padding:.7rem 1.2rem;text-align:center;text-decoration:none;}
+.hl-links a.hl-call:hover{background:#1A1A18;color:#F5F0E8;}
+.hl-burger{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer;}
+.hl-burger span{display:block;height:2px;background:#1A1A18;margin:5px 0;}
+.hl-top a:focus-visible,.hl-burger:focus-visible{outline:2px solid #7A5A16;outline-offset:3px;}
+@media(max-width:860px){
+.hl-burger{display:block;}
+.hl-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:.3rem;background:#F5F0E8;border-bottom:1px solid rgba(26,26,24,.16);padding:1rem 1.4rem 1.6rem;}
+.hl-links.open{display:flex;}
+.hl-links a{font-size:1.05rem;padding:.7rem 0;}
+.hl-links a.hl-call{margin-top:.6rem;padding:1rem;}
+}
+@media(max-width:600px){.hl-top{padding:0 1.4rem;}.hl-top a.hl-logo{font-size:1rem;}}
+</style>
+<div class="hl-top" role="navigation" aria-label="Main">
+  <a class="hl-logo" href="/">Higher <span>Love</span> Event Co.</a>
+  <button class="hl-burger" id="hl-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="hl-links"><span></span><span></span><span></span></button>
+  <div class="hl-links" id="hl-links">
+    <a href="/pricing">Pricing</a>
+    <a href="/decor">Decor</a>
+    <a href="/reviews">Reviews</a>
+    <a href="/about">About</a>
+    <a class="hl-call" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free call</a>
   </div>
-  <button class="hamburger" id="hamburger" aria-label="Menu" onclick="document.getElementById('mob-menu').classList.toggle('open');this.classList.toggle('open');"><span></span><span></span><span></span></button>
-</nav>
-<div id="mob-menu">
-  <a href="/about">About</a>
-  <a href="/reviews">Reviews</a>
-  <a href="/decor">Decor</a>
-  <a href="/blog">Blog</a>
-  <a href="/contact">Contact</a>
-  <a href="/reserve">Reserve</a>
 </div>
+<script>
+(function(){
+  var b=document.getElementById('hl-burger'),l=document.getElementById('hl-links');
+  function set(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}
+  b.addEventListener('click',function(){set(!l.classList.contains('open'));});
+  document.addEventListener('click',function(e){if(!l.contains(e.target)&&!b.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+})();
+</script>
+<!-- END SITE MENU -->
 
 <main>
   <div class="ty-wrap">
     <div class="ty-rule"></div>
     <span class="ty-eyebrow">Message received</span>
-    <h1 class="ty-heading">You&rsquo;ll hear from me within 48 hours.</h1>
-    <p class="ty-body">Thank you for reaching out. I read every inquiry personally and will be in touch shortly. In the meantime, feel free to learn more about how Higher Love works or read reviews from past couples.</p>
+    <h1 class="ty-heading">You&rsquo;ll hear from me within two business days.</h1>
+    <p class="ty-body">Thank you for reaching out. I read every message personally. If you&rsquo;d rather talk sooner, you&rsquo;re welcome to book a free 20 minute call.</p>
     <div class="ty-rule-2"></div>
     <div class="ty-links">
       <a href="/reviews" class="btn">Read reviews</a>
-      <a href="/about" class="btn btn-gold">Meet Kylie</a>
+      <a href="https://calendar.app.google/UnGfKjuPwEZWKgZv5" class="btn btn-gold">Book a free call</a>
     </div>
   </div>
 </main>
@@ -99,17 +122,8 @@ footer a{color:rgba(255,255,255,0.3);}
     &nbsp;&middot;&nbsp;
     <a href="https://instagram.com/higherloveeventco">@higherloveeventco</a>
   </p>
-  <p style="margin-top:0.8rem;font-size:0.62rem;color:rgba(255,255,255,0.15);">&copy; 2025 Higher Love Event Co. &middot; St. Johns, Portland, OR</p>
+  <p style="margin-top:0.8rem;font-size:0.62rem;color:rgba(255,255,255,0.15);">&copy; 2026 Higher Love Event Co. &middot; St. Johns, Portland, OR</p>
 </footer>
 
-<script>
-  document.addEventListener("click", function(e){
-    var m = document.getElementById("mob-menu");
-    var h = document.getElementById("hamburger");
-    if(m && m.classList.contains("open") && !m.contains(e.target) && !h.contains(e.target)){
-      m.classList.remove("open"); h.classList.remove("open");
-    }
-  });
-</script>
 </body>
 </html>
