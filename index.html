@@ -1,306 +1,118 @@
-<!-- =====================================================================
-HIGHER LOVE EVENT CO. — Homepage
-SINGLE SOURCE OF TRUTH: Edit only PRICING + COLLECTIONS in <script>.
-===================================================================== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portland Wedding Planner | Full Service from $3,800 | Higher Love</title>
+<meta name="description" content="Full service wedding planning in Portland, Hood River and the Columbia River Gorge. Published prices from $3,800, two onsite coordinators, and no more than two weddings a month.">
 <link rel="canonical" href="https://www.higherloveeventco.com">
-<meta name="description" content="Higher Love Event Co. is a full service planning studio in St. Johns, Portland, OR, serving Portland, Hood River, and the Columbia River Gorge. Fixed-scope packages, published pricing, pre-designed decor collections, and a process built to eliminate decision fatigue.">
-<title>Portland Wedding Planning | St. Johns | Higher Love Event Co.</title>
-<!-- FIX 1: Replace @import (render-blocking) with preconnect + <link> tags for Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap"></noscript>
-<!-- FIX 7: Preload the above-the-fold photo band image so the browser starts it early -->
-<link rel="preload" as="image" href="/images/NewlywedsStJohnsBridgeWeddingStJohnsInnPortlandOregon.jpg" fetchpriority="high">
-<style>
-  :root{
-    --cream:#F5F0E8;--linen:#EDE9E1;
-    --gold:#B8892A;--gold-deep:#9A7020;--gold-ink:#7A5A16;--gold-pale:#F0E4C4;--gold-text:#52512A;
-    --black:#1A1A18;--charcoal:#2C2C29;--muted:#504E48;
-    --border:rgba(26,26,24,0.10);--border-light:rgba(245,240,232,0.10);
-    --serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',sans-serif;
-    --maxw:1080px;--nav-h:64px;
-}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{background:var(--cream);color:var(--black);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 2.5rem;}
-  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;}
-.eyebrow{font-family:var(--sans);font-size:.65rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-ink);}
-.rise{opacity:0;transform:translateY(20px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1);}
-.rise.in{opacity:1;transform:none;}
-  /* ===== NAV ===== */
-  nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:rgba(245,240,232,0.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0.5px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;z-index:100;}
-.nav-logo{font-family:var(--serif);font-size:1.05rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--black);}
-.nav-logo span{color:var(--gold);}
-.nav-links{display:flex;align-items:center;gap:2rem;list-style:none;}
-.nav-links a{font-size:.60rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--charcoal);text-decoration:none;transition:color .2s;}
-.nav-links a:hover{color:var(--gold);}
-.nav-cta{background:var(--gold);color:var(--cream)!important;padding:.48rem 1.1rem;letter-spacing:.14em;}
-.nav-cta:hover{background:var(--black)!important;color:var(--cream)!important;}
-.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:8px;cursor:pointer;}
-.hamburger span{display:block;width:22px;height:1.5px;background:var(--black);transition:all .3s;}
-.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(4.5px,4.5px);}
-.hamburger.open span:nth-child(2){opacity:0;}
-.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(4.5px,-4.5px);}
-  #mob-menu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:var(--cream);border-bottom:0.5px solid var(--border);padding:1.8rem 2.5rem 2.2rem;z-index:99;flex-direction:column;gap:1.4rem;}
-  #mob-menu.open{display:flex;}
-  #mob-menu a{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--charcoal);text-decoration:none;}
-  @media(max-width:860px){.nav-links{display:none;}.hamburger{display:flex;}}
-  @media(max-width:1050px) and (min-width:861px){.nav-links{gap:1.2rem;}}
-  /* ===== BUTTONS ===== */
-.btn{display:inline-block;font-family:var(--sans);font-weight:600;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:.9rem 2.2rem;border:1.5px solid;transition:.22s ease;cursor:pointer;}
-.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--cream);}
-.btn-gold:hover{background:var(--black);border-color:var(--black);}
-.btn-ghost{background:transparent;border-color:var(--black);color:var(--black);}
-.btn-ghost:hover{background:var(--black);color:var(--cream);}
-.btn-light{border-color:rgba(245,240,232,.4);color:var(--cream);}
-.btn-light:hover{background:var(--cream);color:var(--black);border-color:var(--cream);}
-.btn-outline-gold{background:transparent;border-color:var(--gold);color:var(--gold);}
-.btn-outline-gold:hover{background:var(--gold);color:var(--black);}
-.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:44px;}
-  /* ===== SECTION FRAME ===== */
-  section{padding:72px 0;}
-.sec-head{max-width:680px;margin-bottom:48px;}
-.sec-head .eyebrow::before{content:"";display:block;width:28px;height:1px;background:var(--gold);margin-bottom:.75rem;}
-.sec-head h2{font-size:clamp(2rem,4.2vw,3rem);line-height:1.08;margin:14px 0 0;letter-spacing:-.02em;}
-.sec-head p{margin-top:18px;color:var(--charcoal);font-size:.97rem;line-height:1.8;}
-.divider{height:0.5px;background:var(--border);max-width:var(--maxw);margin:0 auto;}
-  /* ===== HERO — light cream ===== */
-.hero{background:var(--cream);padding:0;padding-top:var(--nav-h);min-height:80vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 60% 50%,rgba(184,137,42,0.06) 0%,transparent 70%);pointer-events:none;}
-.hero-inner{max-width:var(--maxw);margin:0 auto;padding:5rem 2.5rem 4rem;position:relative;z-index:1;}
-.hero-location{font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2.2rem;}
-.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(3rem,6.5vw,5.8rem);line-height:1.0;color:var(--black);max-width:900px;}
-.hero h1 em{font-style:italic;color:var(--gold);}
-.hero-rule{width:48px;height:1px;background:var(--gold);margin:2.8rem 0;}
-.hero p.lead{max-width:540px;color:var(--charcoal);font-size:clamp(1rem,1.4vw,1.12rem);line-height:1.9;}
-.hero .cta-row{justify-content:flex-start;margin-top:3rem;}
-.hero-scroll{position:absolute;bottom:2.5rem;left:2.5rem;display:flex;flex-direction:column;align-items:flex-start;gap:6px;opacity:.3;}
-.hero-scroll span{font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--black);}
-.hero-scroll-line{width:1px;height:40px;background:var(--black);animation:scrollpulse 2s ease-in-out infinite;}
-  @keyframes scrollpulse{0%,100%{opacity:.3;transform:scaleY(1);}50%{opacity:.8;transform:scaleY(1.15);}}
-  /* ===== HOW IT WORKS ===== */
-.calm{background:var(--cream);}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2.4rem;margin-top:12px;}
-.step{padding:2.2rem 0;border-top:1px solid var(--border);position:relative;text-align:left;}
-.step .num{font-family:var(--serif);font-size:3.6rem;color:var(--gold);line-height:1;}
-.step h3{font-size:1.15rem;margin:14px 0 8px;font-family:var(--serif);}
-.step p{font-size:.84rem;color:var(--charcoal);line-height:1.75;}
-  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr;}}
-  @media(max-width:460px){.steps{grid-template-columns:1fr;}.step{padding:1.6rem 0;}}
-  /* ===== TAKEOVER ===== */
-.takeover{margin-top:4px;padding:5.5rem 2.5rem;background:var(--black);text-align:center;position:relative;overflow:hidden;}
-.takeover::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(184,137,42,0.07),transparent 65%);pointer-events:none;}
-.takeover-eyebrow{font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:1.6rem;}
-.takeover-headline{font-family:var(--serif);font-size:clamp(2.6rem,5.5vw,4.5rem);font-weight:300;font-style:italic;color:var(--cream);line-height:1.02;margin:0;}
-.takeover-rule{width:40px;height:1px;background:var(--gold);margin:2.8rem auto;}
-.takeover-sub{font-size:.88rem;color:rgba(245,240,232,.65);line-height:1.9;max-width:400px;margin:0 auto;}
-.takeover-cards{max-width:740px;margin:3rem auto 0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border-light);}
-.takeover-card{background:rgba(245,240,232,.04);padding:1.8rem 2rem;text-align:left;border:0.5px solid rgba(245,240,232,.06);}
-.takeover-card-label{font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem;display:block;}
-.takeover-card p{font-size:.82rem;color:rgba(245,240,232,.5);line-height:1.8;}
-.takeover-card a{display:inline-block;margin-top:.9rem;font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(184,137,42,.4);padding-bottom:2px;text-decoration:none;transition:border-color .2s;}
-.takeover-card a:hover{border-color:var(--gold);}
-  @media(max-width:600px){.takeover-cards{grid-template-columns:1fr;}}
-  /* ===== MEET KYLIE ===== */
-.meet{background:var(--linen);padding:72px 0;}
-.meet-inner{display:grid;grid-template-columns:380px 1fr;gap:72px;align-items:start;}
-.meet-img-wrap{position:relative;align-self:stretch;display:flex;flex-direction:column;}
-.meet-img-wrap img{width:100%;flex:1;min-height:0;height:auto;display:block;filter:grayscale(12%);object-fit:cover;object-position:top;}
-.meet-img-tag{position:absolute;bottom:0;left:0;background:var(--gold);color:var(--black);padding:.9rem 1.4rem;font-family:var(--serif);font-style:italic;font-size:.95rem;line-height:1.3;}
-.meet-text .eyebrow{display:block;margin-bottom:1rem;}
-.meet-text .eyebrow::before{content:"";display:block;width:28px;height:1px;background:var(--gold);margin-bottom:.75rem;}
-.meet-text h2{font-size:clamp(2rem,3.5vw,2.8rem);line-height:1.05;margin-bottom:.4rem;}
-.meet-subtitle{font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:1.8rem;}
-.meet-text p{font-size:.92rem;color:var(--charcoal);line-height:1.85;margin-bottom:1rem;}
-.meet-pull{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2vw,1.55rem);color:var(--gold);line-height:1.5;border-left:2px solid var(--gold);padding-left:1.4rem;margin:2rem 0;max-width:480px;}
-.meet-sig{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.15rem;margin-top:1.8rem;display:block;}
-  @media(max-width:860px){.meet-inner{grid-template-columns:1fr;gap:2.5rem;}.meet-inner>*{min-width:0;}.meet-img-wrap img{aspect-ratio:5/4;max-height:400px;object-position:center top;}.meet-img-tag{position:static;display:inline-block;margin-top:.5rem;}}
-.pkg-section{background:var(--linen);}
-  /* ===== PACKAGES ===== */
-.toggle{display:inline-flex;border:0.5px solid var(--border);overflow:hidden;margin-bottom:44px;}
-.toggle button{font-family:var(--sans);font-weight:600;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:12px 28px;border:none;background:var(--linen);color:var(--muted);cursor:pointer;transition:.2s;}
-.toggle button.active{background:var(--black);color:var(--cream);}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:0.5px solid var(--border);}
-.tier{background:var(--cream);border-top:3px solid var(--gold);padding:3rem 2.4rem;display:flex;flex-direction:column;position:relative;border-right:0.5px solid var(--border);}
-.tier:last-child{border-right:none;}
-.tier.popular{background:var(--black);border-top:3px solid var(--gold);}
-.tier.popular h3{color:var(--cream);}
-.tier.popular .count{color:var(--gold);}
-.tier.popular .price{color:var(--cream);}
-.tier.popular .from{color:rgba(245,240,232,.35)!important;}
-.tier.popular .btn{border-color:var(--gold);color:var(--gold);background:transparent;}
-.tier.popular .btn:hover{background:var(--gold);color:var(--black);}
-.tier .flag{display:inline-block;background:var(--gold);color:var(--black);font-size:.58rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;margin-bottom:16px;}
-.tier h3{font-size:1.6rem;font-family:var(--serif);}
-.tier .count{font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin-top:6px;}
-.tier .price{font-family:var(--serif);font-size:2.8rem;margin:24px 0 6px;letter-spacing:-.02em;}
-.tier .price .from{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-family:var(--sans);}
-.tier .btn{margin-top:auto;text-align:center;}
-  @media(max-width:820px){.tiers{grid-template-columns:1fr;border:0.5px solid var(--border);}.tier{border-right:none;border-bottom:0.5px solid var(--border);}.tier:last-child{border-bottom:none;}}
-.fine-print{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem;margin-top:2.6rem;text-align:left;}
-.fine-print>div{border-top:1px solid var(--border);padding-top:1.1rem;}
-.fine-print h3{font-family:var(--sans);font-size:.6rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.6rem;}
-.fine-print p{font-size:.82rem;color:var(--charcoal);line-height:1.75;}
-.fine-print a{color:var(--gold-ink);font-weight:600;}
-  @media(max-width:760px){.fine-print{grid-template-columns:1fr;gap:1.4rem;}}
-.loc-short{display:none;}
-  @media(max-width:600px){.loc-full{display:none;}.loc-short{display:inline;}}
-.safety-net{text-align:center;margin-top:36px;font-size:.88rem;color:var(--muted);}
-.safety-net a{color:var(--gold-deep);font-weight:600;}
-.incl-strip{margin-top:3rem;border-top:0.5px solid var(--border);padding-top:2.5rem;text-align:center;}
-.incl-chips{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.2rem;}
-.incl-chip{font-family:var(--sans);font-size:.6rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--charcoal);background:var(--cream);border:0.5px solid var(--border);padding:.5rem 1rem;}
-.incl-strip-label{font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem;text-align:center;display:block;}
-.incl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);}
-.incl-cell{background:var(--cream);padding:1.4rem 1.6rem;}
-.incl-cell-label{font-family:var(--sans);font-size:.55rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.75rem;display:block;}
-.incl-cell p{font-size:.8rem;color:var(--charcoal);line-height:1.75;}
-.incl-note{font-size:.7rem;color:var(--muted);text-align:center;margin-top:.9rem;font-style:italic;}
-  @media(max-width:640px){.incl-grid{grid-template-columns:1fr 1fr;}}
-  @media(max-width:400px){.incl-grid{grid-template-columns:1fr;}}
-  /* ===== TIMELINE ===== */
-.timeline{background:var(--linen);padding:72px 0;}
-.timeline-prep{margin-top:8px;margin-bottom:3.5rem;}
-.timeline-prep-label{font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink);display:block;margin-bottom:1.2rem;}
-.prep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
-.prep-cell{background:var(--cream);padding:1.6rem 1.8rem;}
-.prep-cell h3{font-family:var(--serif);font-size:1.15rem;line-height:1.2;margin-bottom:.6rem;}
-.prep-cell p{font-size:.8rem;color:var(--charcoal);line-height:1.8;}
-.prep-cell a{color:var(--gold-deep);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(184,137,42,.4);}
-  @media(max-width:760px){.prep-grid{grid-template-columns:1fr;}}
-.timeline-track{position:relative;margin-top:40px;}
-.timeline-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3.2rem 2.6rem;position:relative;}
-.tstep{position:relative;padding-top:1.7rem;border-top:1px solid var(--border);}
-.tstep-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);position:absolute;top:-5px;left:0;}
-.tstep-when{font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);display:block;margin-bottom:.5rem;}
-.tstep h3{font-family:var(--serif);font-size:1.15rem;color:var(--black);margin-bottom:.55rem;line-height:1.2;}
-.tstep p{font-size:.78rem;color:var(--muted);line-height:1.8;}
-  @media(max-width:860px){.timeline-steps{grid-template-columns:1fr 1fr;gap:2.6rem 2rem;}}
-  @media(max-width:520px){.timeline-steps{grid-template-columns:1fr;gap:2.2rem;}}
-  /* ===== DECOR TABLE ===== */
-.decor-section{background:var(--black);padding:72px 0;}
-.decor-section .sec-head .eyebrow::before{background:var(--gold);}
-.decor-section .sec-head h2{color:var(--cream);}
-.decor-section .sec-head p{color:rgba(245,240,232,.5);}
-.decor-section .eyebrow{color:var(--gold);}
-.decor-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:2rem;}
-.decor-table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.7rem;}
-.decor-table thead tr{border-bottom:1px solid rgba(184,137,42,.5);}
-.decor-table th{padding:.9rem 1.1rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--gold);}
-.decor-table th:first-child{color:rgba(245,240,232,.4);text-align:left;}
-.decor-table th{text-align:right;}
-.decor-table tbody tr:nth-child(odd){background:rgba(245,240,232,.03);}
-.decor-table tbody tr:nth-child(even){background:rgba(245,240,232,.06);}
-.decor-table td{padding:.95rem 1.1rem;text-align:right;font-family:var(--serif);font-size:.95rem;color:rgba(245,240,232,.7);}
-.decor-table td:first-child{font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.1em;color:rgba(245,240,232,.5);text-align:left;border-left:2px solid var(--gold);padding-left:1.1rem;}
-.decor-link{margin-top:1.4rem;display:inline-block;font-family:var(--sans);font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(184,137,42,.4);padding-bottom:2px;}
-.decor-link:hover{border-color:var(--gold);}
-.decor-footnote{font-size:.75rem;color:rgba(245,240,232,.65);margin-top:.6rem;line-height:1.7;}
-.decor-footnote:first-of-type{margin-top:1.2rem;}
-.decor-footnote a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(184,137,42,.4);padding-bottom:1px;}
-  /* ===== TESTIMONIALS ===== */
-.proof{background:var(--linen);padding-top:0;}
-.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);margin-top:8px;}
-.quote{background:var(--cream);padding:2.8rem;display:flex;flex-direction:column;border-top:2px solid var(--gold);}
-.quote .stars{color:var(--gold);letter-spacing:4px;font-size:.8rem;margin-bottom:16px;}
-.quote p{font-family:var(--serif);font-size:1.08rem;line-height:1.6;color:var(--charcoal);font-style:italic;flex:1;}
-.quote .who{margin-top:1.6rem;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--black);}
-.quote .who span{display:block;font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--muted);font-size:.7rem;margin-top:3px;}
-.quotes-cta{margin-top:2rem;font-size:.85rem;}
-.quotes-cta a{color:var(--gold-deep);font-weight:600;text-decoration:none;letter-spacing:.04em;}
-.quotes-cta a:hover{text-decoration:underline;}
-  @media(max-width:640px){.quotes{grid-template-columns:1fr;}}
-.editorial-caption{grid-template-columns:1fr auto 1fr;gap:1.5rem;align-items:center;line-height:1.6;}
-  @media(max-width:640px){.editorial-caption{grid-template-columns:1fr;gap:.5rem;padding:1.2rem 1.4rem;}.editorial-caption .ec-credit{text-align:center;}}
-  /* ===== SUSTAINABILITY ===== */
-.sustain{background:var(--black);padding:72px 0;}
-.sustain .sec-head .eyebrow{color:var(--gold);}
-.sustain .sec-head .eyebrow::before{background:var(--gold);}
-.sustain .sec-head h2{color:var(--cream);}
-.sustain .sec-head p{color:rgba(245,240,232,.45);}
-.sustain-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(245,240,232,.06);margin-top:40px;}
-.sustain-card{background:var(--charcoal);padding:2.8rem 2.2rem;}
-.sustain-card-label{font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:1rem;}
-.sustain-card h3{font-family:var(--serif);font-size:1.35rem;color:var(--cream);margin-bottom:.9rem;line-height:1.2;font-weight:400;}
-.sustain-card p{font-size:.83rem;color:rgba(245,240,232,.70);line-height:1.9;}
-  @media(max-width:860px){.sustain-inner{grid-template-columns:1fr 1fr;}}
-  @media(max-width:480px){.sustain-inner{grid-template-columns:1fr;}}
-  /* ===== RULES ===== */
-.rules{background:var(--cream);text-align:center;padding:72px 0;}
-.rules-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:40px;}
-.rule{background:var(--linen);padding:3rem 2rem;}
-.rule .big{font-family:var(--serif);font-size:3.5rem;color:var(--black);line-height:1;display:block;margin-bottom:.6rem;}
-.rule .big em{font-style:italic;color:var(--gold);}
-.rule p{color:var(--muted);font-size:.85rem;line-height:1.7;max-width:200px;margin:0 auto;}
-.rules .sec-head{margin:0 auto 48px;text-align:center;}
-.rules .sec-head .eyebrow::before{margin-left:auto;margin-right:auto;}
-  @media(max-width:640px){.rules-grid{grid-template-columns:1fr;}}
-  /* ===== CLOSING CTA ===== */
-.closing{background:var(--linen);text-align:center;padding:88px 24px;position:relative;overflow:hidden;}
-.closing::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:800px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
-.closing .eyebrow{display:block;margin-bottom:18px;color:var(--gold-ink);}
-.closing .eyebrow::before{content:"";display:block;width:28px;height:1px;background:var(--gold);margin:0 auto .75rem;opacity:.6;}
-.closing h2{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.02;max-width:680px;margin:0 auto;color:var(--black);}
-.closing h2 em{font-style:italic;color:var(--gold);}
-.closing p{max-width:440px;margin:20px auto 0;color:var(--muted);font-size:.9rem;line-height:1.8;}
-.closing .cta-row{margin-top:44px;}
-  /* ===== FOOTER ===== */
-  footer{background:var(--charcoal);padding:72px 0 48px;}
-.foot-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:3.5rem;padding-bottom:3rem;border-bottom:0.5px solid rgba(245,240,232,.06);margin-bottom:2rem;text-align:left;}
-.foot-brand .nav-logo{font-size:1.15rem;display:block;margin-bottom:14px;color:var(--cream);text-decoration:none;}
-.foot-brand p{font-size:.82rem;color:rgba(245,240,232,.55);line-height:1.8;max-width:240px;margin-top:10px;}
-.foot-brand .foot-sig{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:.95rem;margin-top:1.2rem;display:block;}/* gold ok on dark charcoal bg */
-.foot-col h2{font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;}
-.foot-col ul{list-style:none;}
-.foot-col li{margin-bottom:9px;}
-.foot-col a{font-size:.82rem;color:rgba(245,240,232,.55);text-decoration:none;transition:color .2s;}
-.foot-col a:hover{color:var(--gold);}
-.foot-col address{font-style:normal;font-size:.82rem;color:rgba(245,240,232,.55);line-height:2;}
-.foot-col address a{color:rgba(245,240,232,.55);}
-.foot-bottom{display:flex;justify-content:space-between;font-size:.62rem;color:rgba(245,240,232,.5);letter-spacing:.04em;}
-  @media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;gap:2rem;}}
-  @media(max-width:480px){.foot-grid{grid-template-columns:1fr;}.foot-bottom{flex-direction:column;gap:.4rem;}}
-  /* ===== RESPONSIVE ===== */
-  @media(max-width:600px){
-.wrap{padding:0 1.4rem;}
-    section{padding:52px 0;}
-.hero-inner{padding:4rem 1.4rem 3rem;}
-    nav{padding:0 1.4rem;}
-.cta-row{flex-direction:column;align-items:stretch;margin-top:28px;}
-.cta-row .btn{text-align:center;}
-.toggle{display:flex;width:100%;margin-bottom:28px;}
-.toggle button{flex:1;padding:12px 8px;font-size:.65rem;}
-.tier{padding:2rem 1.4rem;}
-.quote{padding:1.8rem;}
-.closing{padding:72px 1.4rem;}
-.closing .cta-row{flex-direction:column;align-items:stretch;}
-.closing .btn{text-align:center;}
-}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;}
-  /* FIX 8: Respect reduced-motion preferences */
-  @media(prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto;}
-    .rise{opacity:1;transform:none;transition:none;}
-    .hero-scroll-line{animation:none;}
-  }
-</style>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.higherloveeventco.com">
-<meta property="og:title" content="Portland Wedding Planning | Higher Love Event Co.">
-<meta property="og:description" content="Fixed-scope wedding planning in St. Johns, Portland. Published pricing, pre-designed decor collections, and two onsite coordinators on the day.">
+<meta property="og:title" content="Portland Wedding Planner | Full Service from $3,800 | Higher Love">
+<meta property="og:description" content="Full service wedding planning in Portland, Hood River and the Columbia River Gorge. Published prices from $3,800, two onsite coordinators, and no more than two weddings a month.">
 <meta property="og:image" content="https://www.higherloveeventco.com/images/NewlywedsStJohnsBridgeWeddingStJohnsInnPortlandOregon.jpg">
 <meta property="og:site_name" content="Higher Love Event Co.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Portland Wedding Planning | Higher Love Event Co.">
-<meta name="twitter:description" content="Fixed-scope wedding planning in St. Johns, Portland. Published pricing, pre-designed decor collections, and two onsite coordinators on the day.">
-<meta name="twitter:image" content="https://www.higherloveeventco.com/images/NewlywedsStJohnsBridgeWeddingStJohnsInnPortlandOregon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap">
+<style>
+:root{--cream:#F5F0E8;--linen:#EDE9E1;--gold:#B8892A;--gold-ink:#7A5A16;--black:#1A1A18;--charcoal:#2C2C29;--muted:#504E48;--line:rgba(26,26,24,.16);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--cream);color:var(--black);font:400 1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--gold-ink)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.1;text-wrap:balance}
+h1{font-weight:300;font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.02}
+h1 em,h2 em{color:var(--gold-ink)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.6rem}
+.wrap{max-width:1120px;margin:0 auto;padding:0 2.5rem}
+section{padding:88px 0}
+.linen{background:var(--linen)}
+.lede{margin-top:1rem;max-width:620px;color:var(--charcoal)}
+.btn{display:inline-block;background:var(--gold);color:var(--black);font-weight:600;font-size:.95rem;line-height:1.3;text-decoration:none;text-align:center;padding:1rem 1.8rem;transition:background .2s,color .2s}
+.btn:hover{background:var(--black);color:var(--cream)}
+.quiet{display:inline-block;padding:.7rem 0;font-weight:500;font-size:.95rem;text-underline-offset:4px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.6rem;margin-top:2rem}
+.credit{font-size:.8125rem;color:var(--muted);margin-top:.5rem}
+.credit a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;z-index:200;background:var(--black);color:var(--cream);padding:.8rem 1.2rem}
+/* Menu */
+.top{position:sticky;top:0;z-index:100;background:var(--cream);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;padding:0 2.5rem}
+.logo{font-family:var(--serif);font-size:1.15rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--black);white-space:nowrap}
+.logo span{color:var(--gold-ink)}
+.links{display:flex;align-items:center;gap:2rem}
+.links a:not(.btn){font-size:.9rem;font-weight:500;color:var(--charcoal);text-decoration:none;padding:.6rem 0}
+.links a:not(.btn):hover,.links a[aria-current]{color:var(--gold-ink);text-decoration:underline;text-underline-offset:6px}
+.links .btn{padding:.7rem 1.2rem;font-size:.9rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;padding:10px}
+.burger span{display:block;height:2px;background:var(--black);margin:5px 0}
+/* Packages */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:2.6rem}
+.tier{background:var(--cream);padding:2.2rem 2rem}
+.tier h3{font-size:2rem}
+.tier p{color:var(--muted)}
+.tier dl{margin-top:1.4rem}
+.tier dl div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid var(--line);padding:.8rem 0}
+.tier dt{font-size:.92rem}
+.tier dd{font-family:var(--serif);font-size:1.9rem;font-weight:500;line-height:1.1}
+/* Closing and footer */
+.closing{background:var(--black);color:var(--cream);text-align:center}
+.closing p{max-width:520px;margin:1.2rem auto 0;color:rgba(245,240,232,.82)}
+.closing .actions{justify-content:center}
+.closing .btn:hover{background:var(--cream);color:var(--black)}
+.closing .quiet{color:var(--cream)}
+footer{background:var(--charcoal);color:rgba(245,240,232,.8);padding:56px 0 40px;font-size:.92rem}
+footer a{color:inherit;text-decoration:none;display:inline-block;padding:.3rem 0}footer a:hover{color:#fff;text-decoration:underline}
+footer .logo{color:var(--cream)}footer .logo span{color:#D3A548}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:2.4rem}
+.foot ul{list-style:none}.foot p{margin-top:.6rem;max-width:270px}
+.legal{margin-top:2.4rem;font-size:.8125rem}
+.callbar{display:none}
+@media(max-width:860px){
+.burger{display:block}
+.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:.3rem;background:var(--cream);border-bottom:1px solid var(--line);padding:1rem 1.4rem 1.6rem}
+.links.open{display:flex}.links a:not(.btn){font-size:1.05rem;padding:.7rem 0}.links .btn{margin-top:.6rem;padding:1rem}
+.tiers{grid-template-columns:minmax(0,1fr)}
+.foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media(max-width:480px){.foot>:first-child,.foot>:last-child{grid-column:1/-1}}
+@media(max-width:600px){
+.wrap{padding:0 1.4rem}.bar{padding:0 1.4rem}section{padding:60px 0}
+.logo{font-size:1rem}.actions .btn{width:100%}
+.tier{padding:1.8rem 1.4rem}
+.callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:.7rem 1.4rem calc(.7rem + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.callbar.show{transform:none;visibility:visible}.callbar .btn{display:block}
+footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.note{background:var(--black);color:var(--cream);text-align:center;font-size:.92rem;padding:.75rem 1.4rem}.note a{color:#E4BC66;font-weight:600;text-underline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);min-height:min(680px,calc(100svh - 120px))}
+.hero-copy{padding:3.5rem 3.5rem 3.5rem max(2.5rem,calc((100vw - 1120px)/2 + 2.5rem));align-self:center}
+.hero-copy .lede{font-size:1.06rem;margin-top:1.4rem}
+.hero-pic{position:relative}.hero-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:61% 50%}
+.hero-pic .credit{position:absolute;right:.8rem;bottom:.7rem;margin:0;background:rgba(26,26,24,.72);color:var(--cream);padding:.2rem .6rem}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem;list-style:none}
+.facts li{font-size:.92rem;color:var(--charcoal);line-height:1.45}.facts strong{display:block;font:500 2.3rem/1.1 var(--serif);color:var(--black)}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.quotes blockquote{font:italic 400 clamp(1.45rem,2.4vw,1.9rem)/1.4 var(--serif)}
+.quotes figcaption{margin-top:1.1rem;font-size:.92rem;color:var(--muted)}.quotes figcaption b{color:var(--black);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.6rem;margin-top:2.6rem;list-style:none;counter-reset:s}
+.steps li{border-top:2px solid var(--gold);padding-top:1.3rem}.steps p{margin-top:.6rem;color:var(--charcoal);font-size:.97rem}
+.more{margin-top:2rem;max-width:720px}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4.5rem;align-items:center}
+.split.flip{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.split img{width:100%;object-fit:cover}.kylie{aspect-ratio:4/5;object-position:top}.party{aspect-ratio:3/2}
+.split p:not(.credit){margin-top:1.1rem;color:var(--charcoal)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero-pic{order:-1;height:clamp(230px,34svh,420px)}.hero-pic img{object-position:60% 42%}.hero-copy{padding:2rem 2.5rem 2.4rem}
+.facts{grid-template-columns:1fr 1fr}.quotes,.steps,.split,.split.flip{grid-template-columns:minmax(0,1fr);gap:2.4rem}.kylie{aspect-ratio:1}}
+@media(max-width:600px){.hero-copy{padding:1.6rem 1.4rem 2rem}.hero-copy h1{font-size:clamp(2.35rem,10.5vw,3rem)}.hero-copy .lede{font-size:1rem;margin-top:1rem}.hero-copy .actions{margin-top:1.4rem}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -355,394 +167,178 @@ SINGLE SOURCE OF TRUTH: Edit only PRICING + COLLECTIONS in <script>.
 </script>
 </head>
 <body>
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="/">Higher <span>Love</span> Event Co.</a>
-  <ul class="nav-links">
-    <li><a href="/about">About</a></li>
-    <li><a href="/reviews">Reviews</a></li>
-    <li><a href="/decor">Decor</a></li>
-    <li><a href="/blog">Blog</a></li>
-    <li><a href="https://marriedunderthebridge.com/">Elopements</a></li>
-    <li><a href="/faq">FAQ</a></li>
-    <li><a href="/contact" class="nav-cta">Contact</a></li>
-  </ul>
-  <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mob-menu" onclick="document.getElementById('mob-menu').classList.toggle('open');this.classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'));"><span></span><span></span><span></span></button>
-</nav>
-<div id="mob-menu">
-  <a href="/">Home</a>
-  <a href="/about">About</a>
-  <a href="/reviews">Reviews</a>
-  <a href="/decor">Decor</a>
-  <a href="/blog">Blog</a>
-  <a href="https://marriedunderthebridge.com/">Elopements</a>
-  <a href="/faq">FAQ</a>
-  <a href="/contact">Contact</a>
-</div>
-<!-- MAIN CONTENT -->
-<main id="main-content">
-<!-- HERO — full bleed dark -->
-<header class="hero">
-  <div class="hero-inner">
-    <span class="hero-location rise"><span class="loc-full">Full service planning studio &middot; Portland, Hood River &amp; the Columbia River Gorge</span><span class="loc-short">Full service planning studio &middot; Portland &amp; the Gorge</span></span>
-    <h1 class="rise">Portland wedding planning <em>without the overwhelm.</em></h1>
-    <div class="hero-rule rise"></div>
-    <p class="lead rise">For couples who want a beautiful wedding without spending a year buried in spreadsheets and vendor emails. Higher Love was built for you. You make a few simple choices, and I take it from there.</p>
-    <div class="cta-row rise">
-      <a class="btn btn-gold" href="/contact">Get in touch</a>
-      <a class="btn btn-ghost" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5" aria-label="Schedule a discovery call to learn more">Schedule a discovery call</a>
+<a class="skip" href="#main-content">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <div class="bar">
+    <a class="logo" href="/">Higher <span>Love</span> Event Co.</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+    <div class="links" id="links">
+      <a href="/pricing">Pricing</a>
+      <a href="/decor">Decor</a>
+      <a href="/reviews">Reviews</a>
+      <a href="/about">About</a>
+      <a class="btn" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free call</a>
     </div>
+  </div>
+</nav>
+<main id="main-content">
+
+<div class="note" id="note">Portland park wedding in 2027? Reservation Day is January 4. <a href="/blog/portland_parks_wedding_reservation">Read my guide</a></div>
+<header class="hero">
+  <div class="hero-copy">
+    <h1>Portland wedding planning <em>without the overwhelm.</em></h1>
+    <p class="lede">You make a few simple choices. I take care of the venue search, vendors, design, and every detail of the day.</p>
+    <div class="actions">
+      <a class="btn" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free 20 minute call</a>
+      <a class="quiet" href="#packages">See prices</a>
+    </div>
+  </div>
+  <div class="hero-pic">
+    <img src="/images/NewlywedsStJohnsBridgeWeddingStJohnsInnPortlandOregon.jpg" alt="Newlyweds walking arm in arm across the St. Johns Bridge in Portland, Oregon" width="1240" height="825" fetchpriority="high">
+    <p class="credit">Photo: <a href="https://www.lindsayblairphotography.com/">Lindsay Blair Photography</a></p>
   </div>
 </header>
-<!-- PHOTO BAND -->
-<!-- FIX 2: Added fetchpriority="high" to LCP image, added explicit width/height -->
-<div style="background:var(--cream);padding-bottom:56px;line-height:0;">
-  <img src="/images/NewlywedsStJohnsBridgeWeddingStJohnsInnPortlandOregon.jpg" alt="Newlyweds at a Portland, Oregon wedding" width="1080" height="580" fetchpriority="high" decoding="async" style="width:100%;display:block;max-height:580px;object-fit:cover;">
-  <span style="font-family:var(--sans);font-size:.62rem;letter-spacing:.1em;color:var(--charcoal);text-align:right;padding:.5rem 2.5rem;display:block;opacity:.7;">Photo: <a href="https://www.lindsayblairphotography.com/" target="_blank" rel="noopener" style="color:var(--charcoal);text-decoration:none;border-bottom:1px solid var(--charcoal);">Lindsay Blair Photography</a></span>
+<div class="linen">
+  <ul class="wrap facts" style="padding-top:1.9rem;padding-bottom:1.9rem">
+    <li><strong>40+</strong>weddings coordinated</li>
+    <li><strong>30+</strong>Northwest venues</li>
+    <li><strong>2</strong>weddings a month, at most</li>
+    <li><strong>$3,800</strong>starting price</li>
+  </ul>
 </div>
-<!-- MEET KYLIE -->
-<section class="meet">
+
+<section>
   <div class="wrap">
-    <div class="meet-inner">
-      <!-- FIX 3: Added explicit width/height and loading="lazy" to Kylie portrait -->
-      <div class="meet-img-wrap">
-        <img src="images/KylieHigherLoveEventCoWeddingPlanner.jpeg" alt="Kylie, Portland wedding planner and founder of Higher Love Event Co. in St. Johns, Portland, OR" width="380" height="500" loading="lazy" decoding="async">
-        <span style="font-family:var(--sans);font-size:.62rem;letter-spacing:.1em;color:var(--charcoal);text-align:right;padding:.5rem 0 0;display:block;opacity:.7;">Photo: <a href="https://ellekendall.com/" target="_blank" rel="noopener" style="color:var(--charcoal);text-decoration:none;border-bottom:1px solid var(--charcoal);">Elle Kendall Photography</a></span>
-      </div>
-      <div class="meet-text">
-                <h2>Hi, I&rsquo;m Kylie.</h2>
-        <span class="meet-subtitle">Founder &middot; Portland born &amp; raised &middot; St. Johns local</span>
-        <p>I&rsquo;ve spent nearly seven years working in the wedding industry, across venue management, catering sales, luxury coordination, and large-scale event production. That includes 40+ weddings at 30+ Pacific Northwest venues, and I&rsquo;m a preferred planner for St. Johns Inn and Weddinglandia. I know how venues operate, how vendors think, and how to make a wedding day feel completely effortless for the people getting married.</p>
-        <blockquote class="meet-pull">Hiring a planner should reduce the decisions you&rsquo;re making, not just help you manage them.</blockquote>
-        <p>Most planning models give you three tiers: day-of, partial planning, full-service. Most of them help you manage your decisions. Higher Love is built to reduce them, with a tried and true formula with pre-curated options at every turn, so the choices you face are narrow, clear, and manageable.</p>
-        <span class="meet-sig">Hire love. Higher love.</span>
-        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn btn-ghost" href="/about">Meet Kylie</a>
-          <a class="btn btn-gold" href="/contact">Get in touch</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- HOW IT WORKS -->
-<section class="calm">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">How it works</span>
-      <h2>The big decisions made simple, one step at a time.</h2>
-      <p>No research. No rabbit holes. No decision fatigue. Just a clear sequence of simple choices, and someone ready to guide you through each one.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="num">01</div><h3>Pick your package</h3><p>Choose your celebration type and guest count. A $1,500 deposit reserves your planning package at booking. Choose a decor collection now if you already know the look you want, or decide later, whether that&rsquo;s a collection or a custom design.</p></div>
-      <div class="step"><div class="num">02</div><h3>Pick your venue</h3><p>Once your package is confirmed, I&rsquo;ll present up to five fully vetted venue options for your date range, each ranked with honest pros and cons. We tour your top three together.</p></div>
-      <div class="step"><div class="num">03</div><h3>Build your team</h3><p>A curated and ranked shortlist of up to three vendors per category: catering, photography, music, and more, matched to your vision and budget.</p></div>
-    </div>
-    <p  style="margin-top:1.6rem;"><a href="/timeline" class="decor-link" style="color:var(--gold-deep);border-bottom-color:rgba(154,112,32,.4);">See the full planning timeline &rarr;</a></p>
-  </div>
-</section>
-<!-- TAKEOVER -->
-<div class="takeover">
-      <span class="takeover-eyebrow">And then</span>
-      <p class="takeover-headline">I take it from there.</p>
-      <div class="takeover-rule"></div>
-      <p class="takeover-sub">Contracts, logistics, timeline, and every detail of the day itself.<br>You show up and enjoy your wedding.</p>
-</div>
-<!-- TESTIMONIALS -->
-<section class="proof">
-  <div style="background:var(--linen);padding-bottom:3.5rem;line-height:0;">
-    <!-- FIX 6: Added explicit width/height to testimonial photo -->
-    <img src="/images/StJohnsInnCeremonyPortlandWeddingVenue.jpg" alt="Wedding ceremony at St. Johns Inn, Portland Oregon, Higher Love Event Co." width="1080" height="580" loading="lazy" decoding="async" style="width:100%;display:block;max-height:580px;object-fit:cover;object-position:center 50%;">
-    <span style="font-family:var(--sans);font-size:.62rem;letter-spacing:.1em;color:var(--charcoal);text-align:right;padding:.5rem 2.5rem;display:block;opacity:.7;">Photo: <a href="https://www.lindsayblairphotography.com/" target="_blank" rel="noopener" style="color:var(--charcoal);text-decoration:none;border-bottom:1px solid var(--charcoal);">Lindsay Blair Photography</a></span>
-  </div>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>From the couples and venues who have worked with me.</h2>
-    </div>
     <div class="quotes">
-      <div class="quote">
-        <div class="stars">★★★★★</div>
-        <p>&ldquo;Neither of us were contacted by anyone once for clarification during the wedding. Kylie was running logistics and making sure everything was taken care of without us having to lift a thumb. We walked away thinking the gale force winds were a special treat &mdash; which never would have been the case had she not jumped into action in advance. She acts with professionalism, is great at her job, and is so much fun to work with. A triple threat.&rdquo;</p>
-        <div class="who">Sage T.<span>Wedding client &middot; Google Review</span></div>
-      </div>
-      <div class="quote">
-        <div class="stars">★★★★★</div>
-        <p>&ldquo;We had less than 3 months to pull together a formal wedding. Kylie was able to make that happen. She put together schedules, planned layouts, and updated us regularly on progress. She was the first one on site, and we didn&rsquo;t have to worry about anything after we left. If you are even considering a planner, give her a call.&rdquo;</p>
-        <div class="who">Amanda R.<span>Wedding client &middot; Google Review</span></div>
-      </div>
-      <div class="quote">
-        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-        <p>&ldquo;She has tons of experience that she pours into her coordination, and her attention to detail is impeccable. She has the perfect mix of creative and organized. &hellip; We weren&rsquo;t stressed at all on our wedding day or the week leading up to it, because we knew everything was in great hands. &hellip; Our wedding day went more smoothly than we could have imagined, and we got to just be present and enjoy every part of it.&rdquo;</p>
-        <div class="who">Rebecca &amp; Dylan<span>Wedding clients &middot; St. Johns Inn</span></div>
-      </div>
-      <div class="quote">
-        <div class="stars">★★★★★</div>
-        <p>&ldquo;Kylie is always a pleasure to work with. She&rsquo;s organized, professional, and makes every event run smoothly. Our team loves when she&rsquo;s at the venue &mdash; everything goes off without a hitch.&rdquo;</p>
-        <div class="who">Crag Rat Hut<span>Venue partner &middot; Google Review</span></div>
-      </div>
+      <figure>
+        <blockquote>&ldquo;We weren&rsquo;t stressed at all on our wedding day or the week leading up to it, because we knew everything was in great hands.&rdquo;</blockquote>
+        <figcaption><b>Rebecca &amp; Dylan</b>, St. Johns Inn</figcaption>
+      </figure>
+      <figure>
+        <blockquote>&ldquo;We had less than 3 months to pull together a formal wedding. Kylie was able to make that happen.&rdquo;</blockquote>
+        <figcaption><b>Amanda R.</b>, Google review</figcaption>
+      </figure>
     </div>
-    <p class="quotes-cta"><a href="/reviews">Read more reviews &rarr;</a></p>
+    <a class="quiet" style="margin-top:1.6rem" href="/reviews">Read more reviews</a>
   </div>
 </section>
-<!-- GROUND RULES — linen -->
-<section class="rules">
+
+<section class="linen">
   <div class="wrap">
-    <div class="sec-head">
-      <h2>The ground rules.</h2>
-    </div>
-    <div class="rules-grid">
-      <div class="rule"><span class="big">2</span><p>weddings a month, max. Every wedding gets my full focus, from the first decision to the last dance.</p></div>
-      <div class="rule"><span class="big">3<em>+</em></span><p>months&rsquo; notice required. The minimum planning lead time for a quality wedding day.</p></div>
-      <div class="rule"><span class="big">Zero</span><p>vendor kickbacks. Every recommendation is made for you, not for me.</p></div>
-    </div>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>We talk</h3><p>A free 20 minute call about your date, guest count and budget. Rough answers are fine.</p></li>
+      <li><h3>You choose</h3><p>I bring you up to five venues, then up to three vendors per category, ranked with honest pros and cons.</p></li>
+      <li><h3>I take it from there</h3><p>Contracts, timeline, decor and vendors. On the day, two coordinators are there from setup to teardown.</p></li>
+    </ol>
+    <a class="quiet" style="margin-top:1.4rem" href="/timeline">See the full planning timeline</a>
   </div>
 </section>
-<!-- PACKAGES -->
-<section id="packages" class="pkg-section">
+
+<section class="linen" id="packages" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Pricing</span>
-      <h2>My pricing is published. No inquiry required.</h2>
-      <p>Higher Love runs on a tried and true formula, with published pricing and pre-curated options at every turn. Decision fatigue is real, and so is the mental load. My job is to make planning simpler, keep you in the loop when it matters, and get you to your wedding day feeling calm and ready.</p>
+    <h2>Three packages, by guest count</h2>
+    <p class="lede">Every package is full service planning, with decor design included.</p>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Petite</h3>
+        <p>Up to 50 guests</p>
+        <dl>
+          <div><dt>Ceremony + reception</dt><dd>$4,500</dd></div>
+          <div><dt>Reception only</dt><dd>$3,800</dd></div>
+        </dl>
+      </div>
+      <div class="tier">
+        <h3>Signature</h3>
+        <p>51 to 90 guests</p>
+        <dl>
+          <div><dt>Ceremony + reception</dt><dd>$5,800</dd></div>
+          <div><dt>Reception only</dt><dd>$5,000</dd></div>
+        </dl>
+      </div>
+      <div class="tier">
+        <h3>Grand</h3>
+        <p>91 to 120 guests</p>
+        <dl>
+          <div><dt>Ceremony + reception</dt><dd>$7,500</dd></div>
+          <div><dt>Reception only</dt><dd>$6,500</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="more" id="decor">The decor itself is priced separately. For 75 guests, my collections run about $3,000 to $3,950, plus delivery.</p>
+    <a class="quiet" href="/pricing">See everything that&rsquo;s included</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <img class="kylie" src="/images/KylieHigherLoveEventCoWeddingPlanner.jpeg" alt="Kylie, founder of Higher Love Event Co." width="649" height="900" loading="lazy">
+      <p class="credit">Photo: <a href="https://ellekendall.com/">Elle Kendall Photography</a></p>
     </div>
     <div>
-      <div class="toggle" role="tablist" aria-label="Package type">
-        <button id="t-full" class="active" role="tab" aria-selected="true" aria-controls="tiers" onclick="setType('full')">Ceremony + Reception</button>
-        <button id="t-recep" role="tab" aria-selected="false" aria-controls="tiers" onclick="setType('recep')">Reception Only</button>
-      </div>
-    </div>
-    <div class="tiers" id="tiers"></div>
-    <div class="fine-print">
-      <div>
-        <h3>Decor</h3>
-        <p>Your planning package includes decor design, coordination, styling, and clearing. Choose one of my eight pre-designed collections or create a custom design together; either way, design is included. The decor itself is priced separately. For 75 guests, collections run about $3,000 to $3,950. <a href="#decor">See decor pricing.</a></p>
-      </div>
-      <div>
-        <h3>Guest count</h3>
-        <p>Your tier is based on your estimated guest count and is locked at the planning midpoint. After that, you only move up a tier if your final count goes more than 15 guests past it. Anyone who needs their own seat counts; babies on a lap don&rsquo;t. Above 120 guests, pricing continues from the Grand package with a charge for each additional table beyond 15, plus a third onsite coordinator: $450 per additional table and $800 for the coordinator for Ceremony + Reception, or $400 per table and $550 for the coordinator for Reception Only. 200 guests is the largest celebration I plan. <a href="/contact">Get in touch for your exact total.</a></p>
-      </div>
-      <div>
-        <h3>Payments &amp; travel</h3>
-        <p>A $1,500 deposit reserves your planning package and is credited toward your total. The remaining balance is split into two equal payments: one at the midpoint of your planning and the final one week before your wedding. I plan weddings across the Portland metro, Hood River, and the Columbia River Gorge. Weddings outside that area include travel costs for my team, billed at cost: lodging, airfare or other transportation, and a daily meal allowance.</p>
-      </div>
-    </div>
-    <div class="incl-strip">
-      <p style="font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:1.4rem;">What&rsquo;s included</p>
-      <div class="incl-chips" id="inclChips">
-        <span class="incl-chip">Venue research &amp; sourcing</span>
-        <span class="incl-chip">Vendor vetting &amp; booking</span>
-        <span class="incl-chip">Contract &amp; deposit tracking</span>
-        <span class="incl-chip">Logistics planning</span>
-        <span class="incl-chip">Master timeline</span>
-        <span class="incl-chip">Vendor communication</span>
-        <span class="incl-chip" id="coordChip">Two onsite coordinators, up to 12 hours</span>
-        <span class="incl-chip">Decor design</span>
-        <span class="incl-chip">Decor coordination</span>
-        <span class="incl-chip">Decor styling &amp; clearing</span>
-        <span class="incl-chip" id="rehearsalChip" style="display:none;">Rehearsal direction</span>
-        <span class="incl-chip" id="ceremonyChip1" style="display:none;">Ceremony planning &amp; timeline</span>
-        <span class="incl-chip" id="ceremonyChip2" style="display:none;">Ceremony site coordination</span>
-      </div>
-    </div>
-    <p class="safety-net">Not sure which package fits? <a href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Schedule a discovery call.</a></p>
-  </div>
-</section>
-<!-- DECOR TABLE — dark treatment -->
-<section class="decor-section" id="decor">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Decor Collections</span>
-      <h2>Design is included. The collections make it easy.</h2>
-      <p>Every planning package includes decor design. Choose one of eight pre-designed collections for a complete look in a single decision, or we&rsquo;ll design something custom together. Either way, I take care of sourcing, coordinating delivery, styling, and clearing.</p>
-    </div>
-    <div class="decor-table-wrap">
-      <table class="decor-table">
-        <thead>
-          <tr>
-            <th style="text-align:left;">Guests</th>
-            <th>Soft &amp; Simple</th>
-            <th>Midnight Romance</th>
-            <th>Modern Vineyard</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>25</td><td>$1,200</td><td>$1,480</td><td>$1,580</td></tr>
-          <tr><td>50</td><td>$2,100</td><td>$2,590</td><td>$2,765</td></tr>
-          <tr><td>75</td><td>$3,000</td><td>$3,700</td><td>$3,950</td></tr>
-          <tr><td>100</td><td>$3,900</td><td>$4,810</td><td>$5,135</td></tr>
-          <tr><td>120</td><td>$4,500</td><td>$5,550</td><td>$5,925</td></tr>
-          <tr><td>160</td><td>$6,000</td><td>$7,400</td><td>$7,900</td></tr>
-          <tr><td>200</td><td>$7,500</td><td>$9,250</td><td>$9,875</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="decor-footnote">Three of eight collections shown. Estimates are for the decor itself and are finalized with your confirmed guest count. Delivery from our rental partner is separate.</p>
-    <a href="/decor" class="decor-link">Explore all 8 decor collections &rarr;</a>
-  </div>
-</section>
-<!-- EDITORIAL PHOTO -->
-<div style="background:var(--cream);line-height:0;">
-  <img src="images/StJohnsInnCeremonyWeddingPortlandOregonBridge.jpg" alt="Wedding ceremony at St. Johns Inn, Portland, OR, Higher Love Event Co." width="1080" height="520" loading="lazy" decoding="async" style="width:100%;display:block;max-height:520px;object-fit:cover;object-position:center 40%;">
-  <div class="editorial-caption" style="display:grid;padding:1.2rem 2.5rem;">
-    <span></span>
-    <p style="font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--muted);text-align:center;">St. Johns Inn, Portland. One of my favorite venues in the neighborhood.</p>
-    <span class="ec-credit" style="font-family:var(--sans);font-size:.62rem;letter-spacing:.1em;color:var(--charcoal);opacity:.7;text-align:right;">Photo: <a href="https://www.lindsayblairphotography.com/" target="_blank" rel="noopener" style="color:var(--charcoal);text-decoration:none;border-bottom:1px solid var(--charcoal);">Lindsay Blair Photography</a></span>
-  </div>
-</div>
-<!-- SUSTAINABILITY — dark -->
-<section class="sustain">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Sustainability is part of the formula.</h2>
-      <p>Your wedding should feel good. So should everything it leaves behind.</p>
-    </div>
-    <div class="sustain-inner">
-      <div class="sustain-card">
-        <span class="sustain-card-label">Rentals over disposables</span>
-        <h3>Nothing single-use if I can help it.</h3>
-        <p>Every decor collection is sourced through a rental partner. Linens, flatware, glassware, and centerpieces are returned, cleaned, and used again. No landfill contribution from your table settings.</p>
-      </div>
-      <div class="sustain-card">
-        <span class="sustain-card-label">Food waste</span>
-        <h3>Leftovers go to people who need them.</h3>
-        <p>When possible, food remaining at the end of the night is donated to St. Johns Village Transitional Housing Complex, right here in the neighborhood.</p>
-      </div>
-      <div class="sustain-card">
-        <span class="sustain-card-label">Florals</span>
-        <h3>Your flowers have a life after the reception.</h3>
-        <p>Unless you&rsquo;d like to keep them, floral arrangements are donated to Assumption Village Assisted Living in St. Johns after the wedding. A centerpiece that spent 6 hours on a reception table can spend another week brightening a room for someone who needs it.</p>
-      </div>
-      <div class="sustain-card">
-        <span class="sustain-card-label">Sourcing locally</span>
-        <h3>Food and flowers, grown close to home.</h3>
-        <p>I work with caterers who source ingredients locally and florists committed to locally grown flowers. If a bloom can be substituted for a locally grown alternative without compromising the look, I'll do it.</p>
-      </div>
+      <h2>Hi, I&rsquo;m Kylie.</h2>
+      <p>I was born and raised in Portland, and I live and work in St. Johns. I&rsquo;ve worked in venue management, catering sales and luxury coordination, so I know how a wedding looks from every side of the table.</p>
+      <p>I never accept vendor kickbacks. Every recommendation is made for you.</p>
+      <a class="quiet" style="margin-top:.8rem" href="/about">More about me</a>
     </div>
   </div>
 </section>
-<!-- CLOSING CTA -->
+
+<section class="linen">
+  <div class="wrap split flip">
+    <div>
+      <h2>One reception, 15 food carts</h2>
+      <p>This couple skipped traditional catering for a food cart pod at Brooklyn Carreta. About 110 guests ate what they liked all night, for roughly $30 each, tips included.</p>
+      <a class="quiet" style="margin-top:.8rem" href="/blog/food-cart-pod-wedding-portland">See how it came together</a>
+    </div>
+    <div>
+      <img class="party" src="/images/SD-Wedding-4210_1_optimized_300.jpg" alt="Wedding guests gathered at the Brooklyn Carreta food cart pod in Portland" width="1239" height="826" loading="lazy">
+      <p class="credit">Photo: <a href="https://baileaves.com">Baileaves Photography</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="closing">
-  <h2>Let&rsquo;s plan your <em>wedding.</em></h2>
-  <p>Clear scope. Published pricing. A formula that works.</p>
-  <div class="cta-row">
-    <a class="btn btn-gold" href="/contact">Get in touch</a>
-    <a class="btn btn-ghost" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5" aria-label="Book a free discovery call with Kylie">Schedule a discovery call</a>
+  <div class="wrap">
+    <h2>Let&rsquo;s talk about your wedding.</h2>
+    <p>Bring a rough guest count, a general budget, and a sense of when you&rsquo;d like to get married. That&rsquo;s all I need.</p>
+    <div class="actions">
+      <a class="btn" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free 20 minute call</a>
+      <a class="quiet" href="/contact">Or send me a message</a>
+    </div>
   </div>
-  <p  style="margin-top:2.2rem;font-size:.82rem;color:var(--muted);max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7;">Before you reach out, the only things you need: a rough guest count, a general budget, and a sense of when you&rsquo;d like to get married.</p>
 </section>
-</main><!-- end #main-content -->
-<!-- FOOTER -->
+</main>
 <footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="nav-logo" href="/">Higher <span>Love</span> Event Co.</a>
-        <p>A wedding planning formula for couples who are happy to hand off the reins. Transparent pricing, pre-curated decor, everything taken care of.</p>
-        <span class="foot-sig">Hire love. Higher love.</span>
-      </div>
-      <div class="foot-col">
-        <h2>Navigate</h2>
-        <ul>
-          <li><a href="/" aria-label="Home, Higher Love Event Co.">Home</a></li>
-          <li><a href="/about" aria-label="About Kylie and Higher Love">About</a></li>
-          <li><a href="/timeline" aria-label="See the full planning timeline">Planning Timeline</a></li>
-          <li><a href="/wedding-budget-guide" aria-label="Portland wedding budget guide">Budget Guide</a></li>
-          <li><a href="/decor" aria-label="View decor collections">Decor</a></li>
-          <li><a href="/reviews" aria-label="Read client reviews">Reviews</a></li>
-          <li><a href="/blog" aria-label="Read the Higher Love blog">Blog</a></li>
-          <li><a href="https://marriedunderthebridge.com/" aria-label="Elopements with Married Under the Bridge">Elopements</a></li>
-          <li><a href="/faq" aria-label="Frequently asked questions">FAQ</a></li>
-          <li><a href="/contact" aria-label="Contact Kylie at Higher Love">Contact</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h2>Contact</h2>
-        <address>
-          <a href="mailto:hello@higherloveeventco.com">hello@higherloveeventco.com</a><br>
-          <a href="tel:5032178500">503-217-8500</a><br>
-          <a href="https://higherloveeventco.com">higherloveeventco.com</a><br>
-          <span style="display:block;width:24px;height:1px;background:var(--gold);margin:1rem 0;opacity:.5;"></span>
-          <a href="https://instagram.com/higherloveeventco">@higherloveeventco</a>
-        </address>
-      </div>
+    <div class="foot">
+      <div><a class="logo" href="/">Higher <span>Love</span> Event Co.</a><p>A full service planning studio in St. Johns, Portland. Hire love. Higher love.</p></div>
+      <ul><li><a href="/pricing">Pricing</a></li><li><a href="/decor">Decor</a></li><li><a href="/reviews">Reviews</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul>
+      <ul><li><a href="/timeline">Planning timeline</a></li><li><a href="/wedding-budget-guide">Budget guide</a></li><li><a href="/faq">FAQ</a></li><li><a href="/blog">Blog</a></li><li><a href="https://marriedunderthebridge.com/">Elopements</a></li></ul>
+      <ul><li><a href="mailto:hello@higherloveeventco.com">hello@higherloveeventco.com</a></li><li><a href="tel:5032178500">503-217-8500</a></li><li><a href="https://instagram.com/higherloveeventco">@higherloveeventco</a></li></ul>
     </div>
-    <div class="foot-bottom">
-      <span>&copy; 2026 Higher Love Event Co.</span>
-      <span>St. Johns, Portland, OR &middot; Pacific Northwest</span>
-    </div>
+    <p class="legal">&copy; <span id="yr">2026</span> Higher Love Event Co. Serving Portland, Hood River and the Columbia River Gorge.</p>
   </div>
 </footer>
+<div class="callbar" id="callbar"><a class="btn" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free 20 minute call</a></div>
 <script>
-  /* =====================================================================
-SINGLE SOURCE OF TRUTH — edit only PRICING + COLLECTIONS below.
-===================================================================== */
-  const PRICING = {
-    tiers: ["Petite","Signature","Grand"],
-    guestBands: ["Up to 50 guests","51 to 90 guests","91 to 120 guests"],
-    popular: -1,
-    types: {
-      full: {
-        prices: [4500,5800,7500],
-        book: [
-          "/contact",
-          "/contact",
-          "/contact"
-        ]
-      },
-      recep: {
-        prices: [3800,5000,6500],
-        book: [
-          "/contact",
-          "/contact",
-          "/contact"
-        ]
-      }
-    }
-  };
-  /* =====================================================================
-Nothing below here needs editing.
-===================================================================== */
-  const money = n => "$" + n.toLocaleString("en-US");
-  let activeType = "full";
-  function renderTiers(){
-    const cfg = PRICING.types[activeType];
-    document.getElementById("tiers").innerHTML = PRICING.tiers.map((name,i)=>`
-<div class="tier${i===PRICING.popular?" popular":""}">
-        ${i===PRICING.popular?'<span class="flag">Most popular</span>':(PRICING.popular>=0?'<span style="display:block;height:21px;margin-bottom:16px;"></span>':'')}
-<h3>${name}</h3>
-<div class="count">${PRICING.guestBands[i]}</div>
-<div class="price">${money(cfg.prices[i])}</div>
-<a class="btn ${i===PRICING.popular?"btn-outline-gold":"btn-ghost"}" href="${cfg.book[i]||"#"}">Get in touch</a>
-</div>`).join("");
-  }
-  function setType(type){
-    activeType = type;
-    document.getElementById("t-full").classList.toggle("active", type==="full");
-    document.getElementById("t-full").setAttribute("aria-selected", type==="full");
-    document.getElementById("t-recep").classList.toggle("active", type==="recep");
-    document.getElementById("t-recep").setAttribute("aria-selected", type==="recep");
-    const show = type==="full" ? "inline-block" : "none";
-    document.getElementById("rehearsalChip").style.display = show;
-    document.getElementById("ceremonyChip1").style.display = show;
-    document.getElementById("ceremonyChip2").style.display = show;
-    document.getElementById("coordChip").textContent = type==="full" ? "Two onsite coordinators, up to 12 hours" : "Two onsite coordinators, up to 8 hours";
-    renderTiers();
-  }
-  setType("full");
-  const io = new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
-  },{threshold:.12});
-  document.querySelectorAll(".rise").forEach((el,i)=>{
-    el.style.transitionDelay = (Math.min(i,5)*80)+"ms";
-    io.observe(el);
-  });
-  document.addEventListener("click", function(e){
-    var m = document.getElementById("mob-menu");
-    var h = document.getElementById("hamburger");
-    if(m && m.classList.contains("open") && !m.contains(e.target) && !h.contains(e.target)){
-      m.classList.remove("open"); h.classList.remove("open");
-      h.setAttribute("aria-expanded","false");
-    }
-  });
+(function(){
+  var b=document.getElementById('burger'),l=document.getElementById('links');
+  function set(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);}
+  b.addEventListener('click',function(){set(!l.classList.contains('open'));});
+  document.addEventListener('click',function(e){if(!l.contains(e.target)&&!b.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  /* On phones, the call button follows along once the first one scrolls away. */
+  var first=document.querySelector('main .btn'),last=document.querySelector('.closing'),bar=document.getElementById('callbar');
+  function upd(){bar.classList.toggle('show',first.getBoundingClientRect().bottom<0&&last.getBoundingClientRect().top>innerHeight);}
+  addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  /* The Reservation Day note removes itself after January 4, 2027. */
+  var n=document.getElementById('note');if(n&&new Date()>=new Date(2027,0,5))n.remove();
+  /* Counts call clicks in Google Analytics, once Analytics is added to the site. */
+  document.addEventListener('click',function(e){var c=e.target.closest('a[href*="calendar.app.google"]');if(c&&window.gtag)gtag('event','book_call_click',{page_path:location.pathname});});
+})();
 </script>
 </body>
 </html>
