@@ -313,7 +313,7 @@ document.addEventListener('click',function(e){
 
 <main id="main-content">
 
-<header class="blog-hero">
+<header class="blog-hero" id="guide-top">
   <div class="wrap">
     <div class="blog-meta">
       <span class="eyebrow">Portland Park Weddings</span>
@@ -323,6 +323,14 @@ document.addEventListener('click',function(e){
       <span class="blog-date">6 min read</span>
     </div>
     <h1>Portland Parks Wedding Reservation Day 2027: <em>how to book your park wedding.</em></h1>
+<!-- RESERVATION DAY NOTE: always shows for people who scan the booth sign. Shows for everyone January 4 to February 28, 2027. -->
+<div id="met-note" hidden style="max-width:680px;margin:0 0 1.6rem;">
+  <p style="background:var(--linen);border-left:3px solid var(--gold);padding:1.1rem 1.4rem;font-size:1rem;line-height:1.6;color:var(--charcoal);">Did we meet at Reservation Day? <a href="https://calendar.app.google/UnGfKjuPwEZWKgZv5" style="color:var(--gold-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;">Book a free 20 minute call</a></p>
+</div>
+<script>
+(function(){var d=new Date();if(/utm_source=booth/.test(location.search)||(d>=new Date(2027,0,4)&&d<new Date(2027,2,1)))document.getElementById('met-note').hidden=false;})();
+</script>
+
     <p class="blog-lede">Dreaming of saying &ldquo;I do&rdquo; under the redwoods at Hoyt Arboretum, on the summit of Mt. Tabor, or beneath the St. Johns Bridge? Portland&rsquo;s parks are some of the most beautiful and affordable places to get married in the city, and reserving one starts with a single morning in January. Here is what to expect.</p>
     <div class="blog-byline">
       <div>
@@ -555,7 +563,7 @@ document.addEventListener('click',function(e){
         <li><a href="/faq">FAQ</a></li>
         <li><a href="/wedding-budget-guide" aria-label="Portland wedding budget guide">Budget Guide</a></li>
         <li><a href="https://marriedunderthebridge.com" target="_blank" rel="noopener" aria-label="Married Under the Bridge Cathedral Park elopements">Under the Bridge</a></li>
-        <li><a href="/contact" aria-label="Contact Higher Love Event Co.">Contact</a></li>
+        <li><a href="/contact" aria-label="Contact Higher Love Event Co.">Contact</a></li><li><a href="/privacy">Privacy</a></li>
       </ul>
     </div>
     <p class="foot-copy">&copy; 2026 Higher Love Event Co. &middot; St. Johns, Portland, OR &middot; Permit information is subject to change. Confirm current dates, fees, and policies with Portland Parks &amp; Recreation at portland.gov/parks/wedding or 503-823-2525. Last reviewed October 19, 2026.</p>
