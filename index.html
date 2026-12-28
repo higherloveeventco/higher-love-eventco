@@ -328,7 +328,7 @@ document.addEventListener('click',function(e){
   <div class="wrap">
     <div class="foot">
       <div><a class="logo" href="/">Higher <span>Love</span> Event Co.</a><p>A full service planning studio in St. Johns, Portland. Hire love. Higher love.</p></div>
-      <ul><li><a href="/pricing">Pricing</a></li><li><a href="/decor">Decor</a></li><li><a href="/reviews">Reviews</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy</a></li></ul>
+      <ul><li><a href="/pricing">Pricing</a></li><li><a href="/park-weddings">Park weddings</a></li><li><a href="/decor">Decor</a></li><li><a href="/reviews">Reviews</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy</a></li></ul>
       <ul><li><a href="/timeline">Planning timeline</a></li><li><a href="/wedding-budget-guide">Budget guide</a></li><li><a href="/faq">FAQ</a></li><li><a href="/blog">Blog</a></li><li><a href="https://marriedunderthebridge.com/">Elopements</a></li></ul>
       <ul><li><a href="mailto:hello@higherloveeventco.com">hello@higherloveeventco.com</a></li><li><a href="tel:5032178500">503-217-8500</a></li><li><a href="https://instagram.com/higherloveeventco">@higherloveeventco</a></li></ul>
     </div>
@@ -348,8 +348,8 @@ document.addEventListener('click',function(e){
   var first=document.querySelector('main .btn'),last=document.querySelector('.closing'),bar=document.getElementById('callbar');
   function upd(){bar.classList.toggle('show',first.getBoundingClientRect().bottom<0&&last.getBoundingClientRect().top>innerHeight);}
   addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
-  /* The Reservation Day note removes itself after January 4, 2027. */
-  var n=document.getElementById('note');if(n&&new Date()>=new Date(2027,0,5))n.remove();
+  /* After January 4, 2027 the banner points to the park weddings page. After March 31 it disappears. */
+  var n=document.getElementById('note'),d=new Date();if(n){if(d>=new Date(2027,3,1))n.remove();else if(d>=new Date(2027,0,5))n.innerHTML='Have your 2027 park permit? <a href="/park-weddings">See how I plan park weddings</a>';}
 })();
 </script>
 </body>
