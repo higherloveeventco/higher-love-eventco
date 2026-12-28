@@ -237,6 +237,20 @@ footer{background:var(--charcoal);padding:48px 0 36px;}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 </style>
+<!-- GOOGLE ANALYTICS -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JR9P9TCKD5"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-JR9P9TCKD5');
+/* Counts clicks on any "book a call" link */
+document.addEventListener('click',function(e){
+  var c=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');
+  if(c)gtag('event','book_call_click',{page_path:location.pathname});
+});
+</script>
+<!-- END GOOGLE ANALYTICS -->
 </head>
 <body>
 

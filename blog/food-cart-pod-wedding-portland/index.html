@@ -235,6 +235,20 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 <meta property="og:image" content="https://www.higherloveeventco.com/images/SD-Wedding-5981_optimized_300.jpg">
 <meta property="og:site_name" content="Higher Love Event Co.">
 <meta name="twitter:card" content="summary_large_image">
+<!-- GOOGLE ANALYTICS -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JR9P9TCKD5"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-JR9P9TCKD5');
+/* Counts clicks on any "book a call" link */
+document.addEventListener('click',function(e){
+  var c=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');
+  if(c)gtag('event','book_call_click',{page_path:location.pathname});
+});
+</script>
+<!-- END GOOGLE ANALYTICS -->
 </head>
 <body>
 

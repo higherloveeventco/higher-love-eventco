@@ -51,6 +51,24 @@ footer a{color:rgba(255,255,255,0.3);}
   #mob-menu a{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--charcoal);text-decoration:none;}
   @media(max-width:860px){.nav-links{display:none;}.hamburger{display:flex;}}
 </style>
+<!-- GOOGLE ANALYTICS -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JR9P9TCKD5"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-JR9P9TCKD5');
+/* Counts clicks on any "book a call" link */
+document.addEventListener('click',function(e){
+  var c=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');
+  if(c)gtag('event','book_call_click',{page_path:location.pathname});
+});
+</script>
+<script>
+/* Counts one inquiry when someone arrives here after sending the contact form */
+try{if(sessionStorage.getItem('hl_sent')){sessionStorage.removeItem('hl_sent');gtag('event','generate_lead',{method:'contact_form'});}}catch(x){}
+</script>
+<!-- END GOOGLE ANALYTICS -->
 </head>
 <body>
 

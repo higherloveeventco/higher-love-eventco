@@ -110,6 +110,20 @@ form .btn{border:0;cursor:pointer;font-family:var(--sans);justify-self:start}
 @media(max-width:860px){.cwrap{padding-top:48px;padding-bottom:64px}.cgrid{grid-template-columns:minmax(0,1fr);gap:3rem;margin-top:2rem}}
 @media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}form .btn,.side .btn{width:100%}footer{padding-bottom:40px}}
 </style>
+<!-- GOOGLE ANALYTICS -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JR9P9TCKD5"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-JR9P9TCKD5');
+/* Counts clicks on any "book a call" link */
+document.addEventListener('click',function(e){
+  var c=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');
+  if(c)gtag('event','book_call_click',{page_path:location.pathname});
+});
+</script>
+<!-- END GOOGLE ANALYTICS -->
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
@@ -178,8 +192,6 @@ form .btn{border:0;cursor:pointer;font-family:var(--sans);justify-self:start}
   document.addEventListener('click',function(e){if(!l.contains(e.target)&&!b.contains(e.target))set(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
   document.getElementById('yr').textContent=new Date().getFullYear();
-  /* Counts call clicks in Google Analytics, once Analytics is added to the site. */
-  document.addEventListener('click',function(e){var c=e.target.closest('a[href*="calendar.app.google"]');if(c&&window.gtag)gtag('event','book_call_click',{page_path:location.pathname});});
 })();
 </script>
 <script>
@@ -193,7 +205,7 @@ form .btn{border:0;cursor:pointer;font-family:var(--sans);justify-self:start}
     if(b.disabled)return;
     b.disabled=true;b.textContent='Sending...';
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
-      .then(function(r){if(!r.ok)throw 0;location.href='/thank-you';})
+      .then(function(r){if(!r.ok)throw 0;try{sessionStorage.setItem('hl_sent','1');}catch(x){}location.href='/thank-you';})
       .catch(function(){reset();f.submit();});
   });
   addEventListener('pageshow',function(e){if(e.persisted)reset();});
