@@ -182,5 +182,22 @@ form .btn{border:0;cursor:pointer;font-family:var(--sans);justify-self:start}
   document.addEventListener('click',function(e){var c=e.target.closest('a[href*="calendar.app.google"]');if(c&&window.gtag)gtag('event','book_call_click',{page_path:location.pathname});});
 })();
 </script>
+<script>
+/* Sends the form, then opens the thank-you page on this site.
+   If that doesn't work, it falls back to Formspree's standard page. */
+(function(){
+  var f=document.querySelector('form'),b=f.querySelector('button[type=submit]'),t=b.textContent;
+  function reset(){b.disabled=false;b.textContent=t;}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(b.disabled)return;
+    b.disabled=true;b.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
+      .then(function(r){if(!r.ok)throw 0;location.href='/thank-you';})
+      .catch(function(){reset();f.submit();});
+  });
+  addEventListener('pageshow',function(e){if(e.persisted)reset();});
+})();
+</script>
 </body>
 </html>
