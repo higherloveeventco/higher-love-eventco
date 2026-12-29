@@ -112,6 +112,8 @@ footer{padding-bottom:100px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero-pic{order:-1;height:clamp(230px,34svh,420px)}.hero-pic img{object-position:60% 42%}.hero-copy{padding:2rem 2.5rem 2.4rem}
 .facts{grid-template-columns:1fr 1fr}.quotes,.steps,.split,.split.flip{grid-template-columns:minmax(0,1fr);gap:2.4rem}.kylie{aspect-ratio:1}}
 @media(max-width:600px){.hero-copy{padding:1.6rem 1.4rem 2rem}.hero-copy h1{font-size:clamp(2.35rem,10.5vw,3rem)}.hero-copy .lede{font-size:1rem;margin-top:1rem}.hero-copy .actions{margin-top:1.4rem}}
+.fit{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 2.6rem;margin-top:2rem}.fit li{font:400 1.55rem/1.3 var(--serif);border-left:2px solid var(--gold);padding-left:1.2rem}
+@media(max-width:860px){.fit{grid-template-columns:minmax(0,1fr);gap:1.4rem}}
 </style>
 <script type="application/ld+json">
 {
@@ -200,8 +202,8 @@ document.addEventListener('click',function(e){
 <div class="note" id="note">Planning a Portland park wedding in 2027? Reservation Day is January 4. <a href="/blog/portland_parks_wedding_reservation">Read my guide</a></div>
 <header class="hero">
   <div class="hero-copy">
-    <h1>Portland wedding planning <em>without the overwhelm.</em></h1>
-    <p class="lede">You make a few simple choices. I take care of the venue search, vendors, design, and every detail of the day.</p>
+    <h1>A Portland wedding that feels like you, <em>without the overwhelm.</em></h1>
+    <p class="lede">You make the fun decisions. I find the venue, build your vendor team, design the decor, and run the day.</p>
     <div class="actions">
       <a class="btn" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free 20 minute call</a>
       <a class="quiet" href="#packages">See prices</a>
@@ -216,7 +218,7 @@ document.addEventListener('click',function(e){
   <ul class="wrap facts" style="padding-top:1.9rem;padding-bottom:1.9rem">
     <li><strong>40+</strong>weddings worked on</li>
     <li><strong>30+</strong>Northwest venues</li>
-    <li><strong>2</strong>weddings a month, at most</li>
+    <li><strong>2</strong>weddings a month, so you get my full attention</li>
     <li><strong>$3,800</strong>starting price</li>
   </ul>
 </div>
@@ -238,13 +240,25 @@ document.addEventListener('click',function(e){
   </div>
 </section>
 
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>We&rsquo;ll get along if</h2>
+    <ul class="fit">
+      <li>You want a beautiful wedding, not a second job.</li>
+      <li>You like to see real prices before you get on a call.</li>
+      <li>You&rsquo;d rather do it your way than the way it&rsquo;s always been done.</li>
+      <li>You want a planner who celebrates every kind of couple.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="linen">
   <div class="wrap">
-    <h2>How it works</h2>
+    <h2>Here&rsquo;s how it works</h2>
     <ol class="steps">
-      <li><h3>We talk</h3><p>A free 20 minute call about your date, guest count and budget. Rough answers are fine.</p></li>
-      <li><h3>You choose</h3><p>I bring you up to five venues, then up to three vendors per category, ranked with honest pros and cons.</p></li>
-      <li><h3>I take it from there</h3><p>Contracts, timeline, decor and vendors. On the day, two coordinators are there from setup to teardown.</p></li>
+      <li><h3>We talk</h3><p>It&rsquo;s free, it takes 20 minutes, and you don&rsquo;t need a Pinterest board. Just tell me what you&rsquo;re picturing.</p></li>
+      <li><h3>You choose</h3><p>I do the research and send you a short list: up to five venues, then up to three vendors for each job, with honest pros and cons.</p></li>
+      <li><h3>You get married</h3><p>Contracts, timeline, vendors, and decor are my job. Two coordinators are there from setup to teardown, so you can be a guest at your own party.</p></li>
     </ol>
     <a class="quiet" style="margin-top:1.4rem" href="/timeline">See the full planning timeline</a>
   </div>
@@ -252,8 +266,8 @@ document.addEventListener('click',function(e){
 
 <section class="linen" id="packages" style="padding-top:0">
   <div class="wrap">
-    <h2>Three packages, by guest count</h2>
-    <p class="lede">Every package is full service planning, with custom decor design and two onsite coordinators included.</p>
+    <h2>Real prices, right here</h2>
+    <p class="lede">Find your guest count. Every package is full service planning, with custom decor design and two onsite coordinators.</p>
     <div class="tiers">
       <div class="tier">
         <h3>Petite</h3>
@@ -280,7 +294,7 @@ document.addEventListener('click',function(e){
         </dl>
       </div>
     </div>
-    <p class="more" id="decor">The decor itself is priced separately. For 75 guests, my curated collections run about $3,000 to $3,950, plus delivery. <a href="/decor">See how decor works</a></p>
+    <p class="more" id="decor">Decor pieces are priced separately, based on the design you choose. <a href="/decor">See how decor works</a></p>
     <a class="quiet" href="/pricing">See everything that&rsquo;s included</a>
   </div>
 </section>
@@ -293,8 +307,9 @@ document.addEventListener('click',function(e){
     </div>
     <div>
       <h2>Hi, I&rsquo;m Kylie.</h2>
-      <p>I was born and raised in Portland, and I live and work in St. Johns. I&rsquo;ve worked in venue management, catering sales and luxury coordination, so I know how a wedding looks from every side of the table.</p>
-      <p>I&rsquo;m insured, and I never accept vendor kickbacks. Every recommendation is made for you.</p>
+      <p>Being engaged should be fun, and it&rsquo;s easy to lose that in all the decisions. I started Higher Love so you can enjoy this time while I take care of the planning.</p>
+      <p>I&rsquo;m a Portland native with seven years in weddings and events, from managing venues to coordinating luxury weddings. I know the places and people here, and I&rsquo;ll help you find the ones that feel right for you.</p>
+      <p>I&rsquo;ll be with you from our first call to the last dance.</p>
       <a class="quiet" style="margin-top:.8rem" href="/about">More about me</a>
     </div>
   </div>
@@ -303,9 +318,9 @@ document.addEventListener('click',function(e){
 <section class="linen">
   <div class="wrap split flip">
     <div>
-      <h2>One reception, 15 food carts</h2>
-      <p>This couple skipped traditional catering for a food cart pod at Brooklyn Carreta. About 110 guests ate what they liked all night, for roughly $30 each, tips included.</p>
-      <a class="quiet" style="margin-top:.8rem" href="/blog/food-cart-pod-wedding-portland">See how it came together</a>
+      <h2>They swapped the caterer for 15 food carts</h2>
+      <p>About 110 guests ate whatever they wanted, all night, for roughly $30 each with tips. Your wedding doesn&rsquo;t have to look like anyone else&rsquo;s. If you have an idea, I&rsquo;d love to help you pull it off.</p>
+      <a class="quiet" style="margin-top:.8rem" href="/blog/food-cart-pod-wedding-portland">See how they did it</a>
     </div>
     <div>
       <img class="party" src="/images/SD-Wedding-4210_1_optimized_300.jpg" alt="Wedding guests gathered at the Brooklyn Carreta food cart pod in Portland" width="1239" height="826" loading="lazy">
@@ -316,8 +331,8 @@ document.addEventListener('click',function(e){
 
 <section class="closing">
   <div class="wrap">
-    <h2>Let&rsquo;s talk about your wedding.</h2>
-    <p>Bring a rough guest count, a general budget, and a sense of when you&rsquo;d like to get married. That&rsquo;s all I need.</p>
+    <h2>So, what are you picturing?</h2>
+    <p>A rough guest count, a loose budget, and a season are plenty to start. No pressure, and no sales pitch.</p>
     <div class="actions">
       <a class="btn" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free 20 minute call</a>
       <a class="quiet" href="/contact">Or send me a message</a>
