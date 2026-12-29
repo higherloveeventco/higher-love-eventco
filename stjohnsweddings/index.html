@@ -256,6 +256,14 @@ footer{background:var(--charcoal);padding:72px 0 48px;text-align:left;}
 .wrap.hero-content{padding-bottom:2.5rem;}
 .venue-note{font-size:.8rem;letter-spacing:.04em;text-transform:none;color:#7A5A16;}
 .venue-body p a,.elope-callout p a{color:#7A5A16!important;font-weight:600;border-bottom:1px solid rgba(122,90,22,.35)!important;}
+.network-grid{align-items:start;}
+details.cat summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
+details.cat summary::-webkit-details-marker{display:none;}
+details.cat summary h3{margin:0;border:0;padding:0;}
+details.cat summary::after{content:"+";font:400 1.5rem/1 var(--serif);color:#7A5A16;}
+details.cat[open] summary::after{content:"\2212";}
+details.cat ul{margin-top:1rem;}
+.landia-inner{display:block!important;max-width:620px;margin:0 auto;text-align:center;}
 </style>
 
 <meta property="og:type" content="website">
@@ -336,7 +344,7 @@ document.addEventListener('click',function(e){
   <div class="wrap hero-content">
     <div class="hero-eyebrow"><span>St. Johns &middot; Portland, Oregon</span></div>
     <h1>Get married in <em>St. Johns.</em></h1>
-    <p class="hero-sub">A genuinely beautiful neighborhood with small-town character, river views, and the prettiest bridge in Portland. Most of the city is already a busy, expensive place to get married. St. Johns is more affordable, and far less discovered.</p>
+    <p class="hero-sub">Small-town character, river views, and the prettiest bridge in Portland.</p>
   </div>
   <span class="hero-credit">Photo: <a href="https://www.lindsayblairphotography.com/" target="_blank" rel="noopener">Lindsay Blair Photography</a></span>
 </header>
@@ -347,13 +355,9 @@ document.addEventListener('click',function(e){
     <div class="intro-inner">
       <span class="eyebrow">Why St. Johns</span>
       <h2>A neighborhood built for gathering.</h2>
-      <p>St. Johns runs on the kind of closeness most neighborhoods lost a long time ago. The florist knows the baker. The taphouse sends people down the street to the wine bar. Business owners show up for each other, cheer each other on, and pitch in when someone needs a hand. It still feels like a small town, where people genuinely want to see one another do well. When you get married here, that whole web of relationships is quietly working in your favor.</p>
-      <p>I plan weddings across Portland and the greater Pacific Northwest, but St. Johns is where I am based and where I have the deepest relationships. When couples choose to marry here, I can lean on a whole neighborhood of people I know and trust to make the day feel local, cohesive, and genuinely theirs.</p>
+      <p>The florist knows the baker, and the taphouse sends people down the street to the wine bar. When you get married here, that whole web of relationships works in your favor.</p>
+      <p>I live and work here, and these are the people and places I know best.</p>
 
-      <div style="background:var(--linen);border:0.5px solid var(--border);border-left:3px solid var(--gold);padding:1.6rem 1.8rem;margin-top:2.2rem;margin-bottom:2.5rem;text-align:left;">
-        <span style="font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.7rem;">A bit of history</span>
-        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);margin-bottom:0;">More than a hundred years ago, St. Johns was its own independent town at the confluence of the Willamette and Columbia rivers, named after James John, an early resident who donated land to build a public school and was known for his generosity. It eventually merged with Portland, but it never lost the small-town feeling. That is still what you feel walking the main street today.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -371,14 +375,14 @@ document.addEventListener('click',function(e){
       <div>
         <span class="eyebrow">Why St. Johns over other Portland neighborhoods</span>
         <h2 style="font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.15;color:var(--black);margin-bottom:1.6rem;">A neighborhood, not a venue.</h2>
-        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);margin-bottom:1.2rem;">St. Johns is not a wedding venue. It is a neighborhood with several places to get married within it. Weddinglandia for an intimate chapel ceremony. The St. Johns Inn, a beautiful historic property where you bring in everything yourself and build the day from scratch. And Cathedral Park, which sits under the gothic arches of the St. Johns Bridge and is one of the most stunning outdoor ceremony locations in Portland.</p>
-        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);margin-bottom:1.2rem;">It is also one of the more affordable areas in Portland for weddings. Most of the reception options here are neighborhood restaurants and bars that do full buyouts, not traditional event venues with rental fees stacked on top of food and beverage minimums.</p>
-        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);">Cathedral Park itself is free to enter and always open to the public. Getting married there requires a permit from Portland Parks and Recreation, which runs about $817 for the staircase and deck, or about $874 for the amphitheater plus a refundable deposit. The setting looks like it costs considerably more than that.</p>
+        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);margin-bottom:1.2rem;">You can marry at an intimate chapel, a historic inn, or under the St. Johns Bridge, then celebrate at a neighborhood restaurant, taphouse, or brewery.</p>
+        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);margin-bottom:1.2rem;">Most receptions here are restaurant and bar buyouts, without a venue rental fee on top.</p>
+        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);">A Cathedral Park permit is about $817 for the staircase and deck, or about $874 for the amphitheater plus a refundable deposit.</p>
       </div>
       <div>
         <span class="eyebrow">St. Johns: It's not that far!</span>
         <h2 style="font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.15;color:var(--black);margin-bottom:1.6rem;">The unofficial neighborhood slogan exists for a reason.</h2>
-        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);margin-bottom:1.6rem;">Every St. Johns local has heard it from friends who have never made the trip: "St. Johns is so far." Here is what the drive actually looks like:</p>
+        <p style="font-size:1rem;line-height:1.9;color:var(--charcoal);margin-bottom:1.6rem;">Here&rsquo;s what the drive really looks like, without traffic:</p>
         <div style="border:0.5px solid var(--border);background:var(--cream);">
           <div style="display:grid;grid-template-columns:1fr auto;padding:1rem 1.4rem;border-bottom:0.5px solid var(--border);">
             <span style="font-family:var(--serif);font-size:1.1rem;color:var(--charcoal);">Pioneer Courthouse Square</span>
@@ -401,7 +405,6 @@ document.addEventListener('click',function(e){
             <span style="font-family:var(--sans);font-size:.75rem;font-weight:600;color:var(--gold);letter-spacing:.08em;">~25 min</span>
           </div>
         </div>
-        <p style="font-size:.82rem;color:var(--muted);margin-top:.8rem;font-style:italic;font-family:var(--serif);">Drive times are approximate without traffic.</p>
       </div>
     </div>
   </div>
@@ -420,7 +423,7 @@ document.addEventListener('click',function(e){
     <div class="sec-head">
       <span class="eyebrow">St. Johns wedding venues</span>
       <h2>Where to get married in St. Johns, Portland.</h2>
-      <p>From a historic inn to neighborhood breweries, taphouses, and restaurants, St. Johns has a venue for every kind of celebration. Some host the whole day, ceremony and all, while others are made for the reception and the party that follows.</p>
+      <p>Some host the whole day, and others are made for the party.</p>
     </div>
 
     <div class="venue-group-label">Ceremony + Reception</div>
@@ -429,7 +432,7 @@ document.addEventListener('click',function(e){
         <div class="venue-num">01</div>
         <div class="venue-body">
           <h3>St. Johns Inn</h3>
-          <p>A 1910 Colonial Revival home on a bluff above the Willamette, shaded by century-old Heritage oaks, with a sprawling lawn and river views a short walk from Cathedral Park and the bridge. It is a blank canvas: you build the day from the ground up, with no required packages or vendor restrictions, and your people can stay the night in the Inn's guest rooms. Higher Love is a preferred planner here.</p>
+          <p>A 1910 home on a bluff above the Willamette, with a big lawn, river views, and guest rooms. You bring in everything yourself, with no required vendors. I&rsquo;m a preferred planner here.</p>
           <img class="venue-photo" src="/images/StJohnsInnVenuePortlandStJohnsWedding.jpg" alt="Wedding guests gathered around dinner tables on the back lawn of St. Johns Inn, Portland Oregon" width="780" height="460" loading="lazy">
           <span class="photo-credit" style="text-align:left;padding-left:0;">Photo: <a href="https://www.lindsayblairphotography.com/" target="_blank" rel="noopener">Lindsay Blair Photography</a></span>
         </div>
@@ -438,7 +441,7 @@ document.addEventListener('click',function(e){
         <div class="venue-num">02</div>
         <div class="venue-body">
           <h3>Cathedral Park Deck &amp; Staircase</h3>
-          <p>The iconic spot beneath the St. Johns Bridge, where the gothic arches frame the river and the light turns golden in the evening. One of the most photographed ceremony locations in Portland. It reopens for permitted weddings on May 1, 2027, and reservations open January 4. <a href="/blog/cathedral-park-wedding" style="color:var(--gold);border-bottom:1px solid rgba(184,137,42,.3);">Read the full Cathedral Park guide.</a></p>
+          <p>The iconic spot under the arches. Reservations open January 4. <a href="/blog/cathedral-park-wedding">Read my Cathedral Park guide.</a></p>
           <span class="venue-note">Reopening May 1, 2027 &middot; up to 100 guests</span>
         </div>
       </div>
@@ -446,7 +449,7 @@ document.addEventListener('click',function(e){
 
     <div class="elope-callout">
       <h3>Elope under the St. Johns Bridge</h3>
-      <p>You can elope at Cathedral Park with no permit required, as long as it is just the two of you, your officiant, and two witnesses. The deck and staircase beneath the bridge are first-come, first-served, and it is hard to imagine a more stunning place to say your vows. If you&rsquo;d like everything planned for you, <a href="https://marriedunderthebridge.com/">Married Under the Bridge</a> is an all-inclusive elopement and picnic reception for up to 20 people, from $2,500.</p>
+      <p>You don&rsquo;t need a permit if it&rsquo;s just the two of you, your officiant, and two witnesses. The spot is first-come, first-served. For everything planned for you, <a href="https://marriedunderthebridge.com/">Married Under the Bridge</a> is an all-inclusive elopement for up to 20 people, from $2,500.</p>
     </div>
 
     <div class="venue-group-label">Ceremony Only</div>
@@ -455,61 +458,61 @@ document.addEventListener('click',function(e){
         <div class="venue-num">03</div>
         <div class="venue-body">
           <h3>Weddinglandia</h3>
-          <p>A beloved St. Johns wedding chapel run by Jasmine and Zach Nye, and my partner in the neighborhood. A beautiful, intimate ceremony space in the heart of St. Johns, with the celebration to follow planned by me. Higher Love is a preferred planner here.</p>
+          <p>An intimate wedding chapel run by Jasmine and Zach Nye, my partners in the neighborhood. I&rsquo;m a preferred planner here.</p>
         </div>
       </div>
       <div class="venue">
         <div class="venue-num">04</div>
         <div class="venue-body">
           <h3>Cathedral Park Amphitheater</h3>
-          <p>An open-air amphitheater within Cathedral Park, available now for permitted ceremonies. A lovely option for couples who want the drama of the park and the bridge for their vows, with room for up to 500 guests. <a href="/park-weddings">See how I plan park weddings.</a></p>
+          <p>Open-air, with the bridge behind you and room for up to 500 guests. <a href="/park-weddings">See how I plan park weddings.</a></p>
         </div>
       </div>
     </div>
 
     <div class="venue-group-label">Reception: Neighborhood Restaurants, Bars &amp; Breweries</div>
-    <p style="font-size:.88rem;color:var(--muted);margin-bottom:1.6rem;max-width:62ch;">These are not traditional event venues. They are beloved St. Johns neighborhood spots that offer full or partial buyouts for receptions and celebrations. Each has its own personality, and none of them will feel like a generic event space.</p>
+    <p style="font-size:.88rem;color:var(--muted);margin-bottom:1.6rem;max-width:62ch;">Neighborhood favorites that offer full or partial buyouts.</p>
     <div class="venue-grid">
       <div class="venue">
         <div class="venue-num">05</div>
         <div class="venue-body">
           <h3>Mosaic Taphouse</h3>
-          <p>A relaxed taphouse for couples who want their celebration to feel like the best night out with everyone they love. Food on-site by Ch&eacute;m Gi&oacute;, one of the neighborhood's favorite Vietnamese restaurants.</p>
+          <p>A relaxed taphouse with food by Chém Gió, one of the neighborhood&rsquo;s favorite Vietnamese restaurants.</p>
         </div>
       </div>
       <div class="venue">
         <div class="venue-num">06</div>
         <div class="venue-body">
           <h3>Stormbreaker Brewing</h3>
-          <p>A neighborhood brewery with room to gather, raise a glass, and celebrate. Great beer, good food, and an easy party atmosphere that works beautifully for a laid-back St. Johns reception.</p>
+          <p>Great beer, good food, and an easy party atmosphere.</p>
         </div>
       </div>
       <div class="venue">
         <div class="venue-num">07</div>
         <div class="venue-body">
           <h3>Leisure Public House</h3>
-          <p>A welcoming public house with the kind of easy, convivial spirit that makes a celebration feel effortless. A great option for rehearsal dinners and after-parties too.</p>
+          <p>A welcoming pub that&rsquo;s also great for rehearsal dinners and after-parties.</p>
         </div>
       </div>
       <div class="venue">
         <div class="venue-num">08</div>
         <div class="venue-body">
           <h3>Bar Nouveau</h3>
-          <p>A beautiful restaurant offering full buyouts for intimate weddings, with elevated food and a lovely space. Up to around 40 guests. One of the best small-wedding options in the neighborhood.</p>
+          <p>A beautiful restaurant for intimate weddings, up to around 40 guests.</p>
         </div>
       </div>
       <div class="venue">
         <div class="venue-num">09</div>
         <div class="venue-body">
           <h3>Urban German</h3>
-          <p>A second-floor restaurant right by the St. Johns Bridge, with killer views, beautiful natural light, and a large deck patio strung with cafe lights. Available for full buyouts and also for catering.</p>
+          <p>A second-floor restaurant by the bridge, with great views and a large deck. They cater, too.</p>
         </div>
       </div>
       <div class="venue">
         <div class="venue-num">10</div>
         <div class="venue-body">
           <h3>Sticky Wicket</h3>
-          <p>A neighborhood spot that does full buyouts, equally suited to the reception, the rehearsal dinner, or the after-party. One of the most versatile options on the main street.</p>
+          <p>Full buyouts for the reception, rehearsal dinner, or after-party.</p>
         </div>
       </div>
     </div>
@@ -531,15 +534,8 @@ document.addEventListener('click',function(e){
     </div>
     <div class="landia-inner">
       <div class="landia-text">
-        <p class="lead">Weddinglandia, run by Jasmine and Zach Nye, is a beloved St. Johns wedding chapel, and my partner in the neighborhood.</p>
-        <p>Many couples marry at the chapel and find themselves wanting more: a reception, a dinner, a real party to follow the ceremony. That is where I come in.</p>
-        <p>Higher Love and Weddinglandia work hand in hand, so a couple can say their vows in the chapel and carry the day straight into a celebration planned, styled, and run by me, using the same St. Johns venues and vendors you see on this page. One neighborhood, one cohesive day, start to finish.</p>
+        <p>Say your vows at the chapel, and I&rsquo;ll plan the dinner or party that follows, with the same St. Johns venues and vendors you see on this page.</p>
         <a class="btn btn-gold" href="https://weddinglandia.com/" target="_blank" rel="noopener">Visit Weddinglandia</a>
-      </div>
-      <div class="landia-card">
-        <div class="step"><div class="num">01</div><div><h4>Say your vows</h4><p>A beautiful ceremony at the Weddinglandia chapel in the heart of St. Johns.</p></div></div>
-        <div class="step"><div class="num">02</div><div><h4>Keep the day going</h4><p>Higher Love plans the reception, dinner, or party that follows, with a decor collection and a curated vendor team.</p></div></div>
-        <div class="step"><div class="num">03</div><div><h4>Stay in the neighborhood</h4><p>St. Johns venues, St. Johns vendors, one cohesive day rooted in this place.</p></div></div>
       </div>
     </div>
   </div>
@@ -557,13 +553,12 @@ document.addEventListener('click',function(e){
     <div class="sec-head">
       <span class="eyebrow">The St. Johns vendor network</span>
       <h2>The people who make St. Johns weddings happen.</h2>
-      <p>These are the local vendors I know, trust, and love working with. Choosing St. Johns means tapping into a whole neighborhood of talented people, many of whom already know these venues inside and out.</p>
+      <p>The local vendors I know and love working with. Choose a category to see them.</p>
     </div>
 
     <div class="network-grid">
 
-      <div class="cat">
-        <h3>Food &amp; Catering</h3>
+      <details class="cat"><summary><h3>Food &amp; Catering</h3></summary>
         <ul>
           <li>Tienda Santa Cruz<span>Authentic tacos, burritos, and tamales from a Mexican mini-mart taqueria and neighborhood institution</span></li>
           <li>Ch&eacute;m Gi&oacute;<span>Vietnamese restaurant and caterer, house of Mosaic Taphouse</span></li>
@@ -575,19 +570,17 @@ document.addEventListener('click',function(e){
           <li>Urban German<span>German cuisine with full buyout and catering options</span></li>
           <li>Cathedral Park Food Carts<span>Food cart pod with multiple cuisines, great for rehearsal dinners</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Welcome Night &amp; Rehearsal Bars</h3>
+      <details class="cat"><summary><h3>Welcome Night &amp; Rehearsal Bars</h3></summary>
         <ul>
           <li>Awesome Beer Bar<span>A relaxed bar space for a welcome night or rehearsal gathering. BYOC: bring your own caterer or food truck.</span></li>
           <li>Sticky Wicket<span>Full buyouts for rehearsal dinners and welcome nights</span></li>
           <li>Signal Station<span>Pizza and patio, a great casual option for the night before</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Florals</h3>
+      <details class="cat"><summary><h3>Florals</h3></summary>
         <ul>
           <li>Still City Flowers<span>Tablescape and elopement floral partner for Higher Love</span></li>
           <li>Small Yard Flowers<span>Locally grown seasonal florals</span></li>
@@ -597,44 +590,39 @@ document.addEventListener('click',function(e){
           <li><a href="https://flowerandflour.shop/" target="_blank" rel="noopener">Flower &amp; Flour</a><span>St. Johns bakery and floral studio in one</span></li>
           <li>Tiny Kind Things<span>Dried and preserved floral arrangements</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Dessert</h3>
+      <details class="cat"><summary><h3>Dessert</h3></summary>
         <ul>
           <li><a href="https://flowerandflour.shop/" target="_blank" rel="noopener">Flower &amp; Flour</a><span>Custom cakes and baked goods from a St. Johns bakery</span></li>
           <li>Sparrow Bakery<span>Portland bakery known for beautiful celebration cakes</span></li>
           <li>Donut Drop<span>St. Johns donut shop, a fun alternative to wedding cake</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Photography</h3>
+      <details class="cat"><summary><h3>Photography</h3></summary>
         <ul>
           <li>Jenny Kang<span>Portland wedding photographer with a warm, editorial style</span></li>
           <li><a href="https://ashleyjenningsphotography.com/" target="_blank" rel="noopener">Ashley Jennings Photography</a><span>Natural light portrait and wedding photography</span></li>
           <li>Amanda Stern Photography<span>Documentary-style wedding photography</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Videography</h3>
+      <details class="cat"><summary><h3>Videography</h3></summary>
         <ul>
           <li>Stone Light Film<span>Cinematic wedding films in the Pacific Northwest</span></li>
           <li>Hummingbird Films<span>Portland wedding videography</span></li>
           <li>Lost Fox Creative<span>Creative wedding films with a documentary feel</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Photo Specialty</h3>
+      <details class="cat"><summary><h3>Photo Specialty</h3></summary>
         <ul>
           <li><a href="https://alchemytintype.com/" target="_blank" rel="noopener">Alchemy Tintype</a><span>Vintage tintype portraits made on-site at your event</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Hair, Beauty &amp; Grooming</h3>
+      <details class="cat"><summary><h3>Hair, Beauty &amp; Grooming</h3></summary>
         <ul>
           <li>Blossom and Beauty<span>Bridal hair and makeup</span></li>
           <li>The Nest<span>Hair salon with a warm welcome for all</span></li>
@@ -644,18 +632,16 @@ document.addEventListener('click',function(e){
           <li>Pampered Orchid<span>Waxing, lashes, tinting, and skincare</span></li>
           <li>North End Barber<span>Classic barbershop in St. Johns</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Music &amp; Entertainment</h3>
+      <details class="cat"><summary><h3>Music &amp; Entertainment</h3></summary>
         <ul>
           <li>Noteworthy DJs and Photobooth<span>DJ services and photo booth rental</span></li>
           <li>Columbia River Strings<span>Live string music for ceremonies and receptions</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Guest Entertainment</h3>
+      <details class="cat"><summary><h3>Guest Entertainment</h3></summary>
         <ul>
           <li>Cathedral Park Jazz Festival<span>Free annual jazz festival in Cathedral Park every summer. The park isn&rsquo;t available for weddings that weekend: July 15 to 19 in 2027</span></li>
           <li>St. Johns Twin Cinema<span>A century-old movie theater showing first-run films, local beer on tap, classic St. Johns</span></li>
@@ -668,43 +654,38 @@ document.addEventListener('click',function(e){
           <li>Smith and Bybee Wetlands<span>The largest protected wetlands within an American city. Kayaking, walking trails, and bird watching just minutes away</span></li>
           <li>Blue Moon Camera &amp; Machine<span>A museum-quality vintage camera shop that draws photographers from around the world, a great stop for out-of-town guests</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Transportation</h3>
+      <details class="cat"><summary><h3>Transportation</h3></summary>
         <ul>
           <li>Northwest Navigator Luxury Coaches<span>Luxury motor coaches for guests and wedding party shuttles</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Drinks &amp; Bar</h3>
+      <details class="cat"><summary><h3>Drinks &amp; Bar</h3></summary>
         <ul>
           <li>Havalina<span>Full-service bar and cocktail catering for events</span></li>
           <li>45th Parallel<span>Oregon wine available for events and gifting</span></li>
           <li>No Doubts Wine Bar<span>Neighborhood wine bar and bottle shop</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Rentals</h3>
+      <details class="cat"><summary><h3>Rentals</h3></summary>
         <ul>
           <li>Arden Event Collective<span>Decor and event rentals, across the river in NW Portland</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Wellness</h3>
+      <details class="cat"><summary><h3>Wellness</h3></summary>
         <ul>
           <li>Fern &amp; Thistle<span>Herbalism and wellness in St. Johns</span></li>
           <li>Allison Kirley Holistic<span>Holistic health and wellness services</span></li>
           <li>Breathe Massage Therapy<span>Massage to keep you calm through wedding week</span></li>
           <li>Mija Hot Yoga<span>Hot yoga studio in the neighborhood</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Favors &amp; Wedding Party Gifts</h3>
+      <details class="cat"><summary><h3>Favors &amp; Wedding Party Gifts</h3></summary>
         <ul>
           <li>Bees and Beans<span>Local honey and coffee, a perfect St. Johns favor</span></li>
           <li>A Nice Lady<span>Curated gifts and goods from a St. Johns shop</span></li>
@@ -716,36 +697,33 @@ document.addEventListener('click',function(e){
           <li>Two Rivers Bookstore<span>Independent bookstore, perfect for book-lover gifts</span></li>
           <li>Rom Shoes<span>Locally made footwear</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Wedding Attire</h3>
+      <details class="cat"><summary><h3>Wedding Attire</h3></summary>
         <ul>
           <li>Hound and Hare Vintage<span>Vintage clothing and accessories for the wedding party</span></li>
           <li>Novedades Prado<span>Quinceanera and wedding dresses</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>After Party</h3>
+      <details class="cat"><summary><h3>After Party</h3></summary>
         <ul>
           <li>The Fixin' To<span>A great St. Johns spot to keep the night going</span></li>
           <li>Havalina<span>Late-night bar with a great atmosphere</span></li>
           <li>Leisure Public House<span>Welcoming pub, easy for a full group</span></li>
           <li>Sticky Wicket<span>Full buyouts available for after-parties</span></li>
         </ul>
-      </div>
+      </details>
 
-      <div class="cat">
-        <h3>Welcome Brunch</h3>
+      <details class="cat"><summary><h3>Welcome Brunch</h3></summary>
         <ul>
           <li>Daydreamer Coffee<span>Coffee and brunch to welcome out-of-town guests the morning after</span></li>
         </ul>
-      </div>
+      </details>
 
     </div>
 
-    <p class="network-foot">This network grows as the neighborhood does. Every vendor on this list is someone I know personally or have worked alongside. They know these venues, they know each other, and they know how to make a St. Johns wedding feel cohesive. If you are a St. Johns wedding vendor who would like to be part of it, reach out.</p>
+    <p class="network-foot">Are you a St. Johns wedding vendor? <a href="/contact" style="color:#7A5A16;font-weight:600;">I&rsquo;d love to meet you.</a></p>
   </div>
 </section>
 
@@ -761,23 +739,23 @@ document.addEventListener('click',function(e){
     <div style="max-width:720px;margin-bottom:1.2rem;">
       <span class="eyebrow">Getting here</span>
       <h2 style="font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.1;color:var(--black);margin-top:0.4rem;">Logistics for out-of-town guests.</h2>
-      <p style="margin-top:.8rem;font-size:0.98rem;color:var(--charcoal);">St. Johns is in North Portland, about 6 miles from downtown. It is most easily reached by car. Here is what your guests need to know.</p>
+      <p style="margin-top:.8rem;font-size:0.98rem;color:var(--charcoal);">St. Johns is in North Portland, about 6 miles from downtown.</p>
     </div>
     <div class="logistics-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);">
       <div style="background:var(--cream);padding:1.6rem 1.8rem;">
         <span style="font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;">Getting here</span>
-        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);">St. Johns is most easily reached by car. From downtown Portland, take US-30 W (St. Helens Road) north along the river. Rideshare is widely available. TriMet bus lines 4 and 16 connect downtown with St. Johns, and line 4 runs most often.</p>
+        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);">Driving is easiest. Rideshare is widely available, and TriMet lines 4 and 16 come from downtown.</p>
       </div>
       <div style="background:var(--cream);padding:1.6rem 1.8rem;">
         <span style="font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;">Where to stay</span>
-        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);">St. Johns Inn has guest rooms on site, ideal for the couple and close family. Most guests will stay in downtown Portland or NW Portland, both 15 to 20 minutes away. The Holiday Inn Columbia Riverfront in North Portland is the closest full-service hotel to the neighborhood.</p>
+        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);">St. Johns Inn has guest rooms for the couple and close family. Most guests stay in downtown or NW Portland, 15 to 20 minutes away. The closest full service hotel is the Holiday Inn Columbia Riverfront.</p>
       </div>
       <div style="background:var(--cream);padding:1.6rem 1.8rem;">
         <span style="font-family:var(--sans);font-size:.58rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;">Getting around</span>
-        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);">Everything in St. Johns is walkable once you are here. The main street, Cathedral Park, Weddinglandia, and most of the venues on this page are within a few blocks of each other. For guests coming from hotels, a rideshare or shuttle is the easiest option. Northwest Navigator runs guest shuttles and I can coordinate that as part of your planning.</p>
+        <p style="font-size:.9rem;line-height:1.8;color:var(--charcoal);">Most of these venues are within a few blocks of each other. For guests at hotels, I can arrange a shuttle as part of your planning.</p>
       </div>
     </div>
-    <p style="font-size:.85rem;background:rgba(184,137,42,0.07);border-left:2px solid var(--gold);padding:1rem 1.2rem;margin-top:1.4rem;color:var(--charcoal);font-family:var(--serif);font-style:italic;max-width:680px;">Planning a spring wedding? The St. Johns Bizarre happens every second Saturday in May: a neighborhood-wide festival with a parade, live music, over 100 vendors, and a beer garden taking up six city blocks. Worth knowing before you set your date.</p>
+    <p style="font-size:.85rem;background:rgba(184,137,42,0.07);border-left:2px solid var(--gold);padding:1rem 1.2rem;margin-top:1.4rem;color:var(--charcoal);font-family:var(--serif);font-style:italic;max-width:680px;"><strong>Planning a spring wedding?</strong> The St. Johns Bizarre street festival is the second Saturday in May, so check it before you set your date.</p>
   </div>
 </section>
 
@@ -787,8 +765,8 @@ document.addEventListener('click',function(e){
     <div class="mission-inner">
       <span class="eyebrow" style="color:var(--gold);">Local first</span>
       <h2 style="font-family:var(--serif);font-weight:300;font-size:clamp(2rem,3.6vw,2.7rem);line-height:1.14;color:var(--white);margin-bottom:1.4rem;">When you marry in St. Johns, I hire St. Johns.</h2>
-      <p style="font-size:1.02rem;line-height:1.9;color:rgba(255,255,255,0.78);margin-bottom:1.2rem;max-width:680px;margin-left:auto;margin-right:auto;">I believe the best weddings are rooted in their place. When a couple chooses to celebrate in St. Johns, my goal is to put as much of that day into the hands of St. Johns and North Portland businesses as I possibly can. The caterer, the florist, the photographer, the bar, the band: a neighborhood, showing up for a neighborhood.</p>
-      <p style="font-size:1.02rem;line-height:1.9;color:rgba(255,255,255,0.78);margin-bottom:2.4rem;max-width:680px;margin-left:auto;margin-right:auto;">That is what it means to plan a wedding here rather than just in Portland. If you are already in love with St. Johns, or just starting to fall for it, I would love to help you make it yours. Full service planning starts at $3,800.</p>
+      <p style="font-size:1.02rem;line-height:1.9;color:rgba(255,255,255,0.78);margin-bottom:1.2rem;max-width:680px;margin-left:auto;margin-right:auto;">My goal is to put as much of your day as I can into the hands of St. Johns and North Portland businesses.</p>
+      <p style="font-size:1.02rem;line-height:1.9;color:rgba(255,255,255,0.78);margin-bottom:2.4rem;max-width:680px;margin-left:auto;margin-right:auto;">Full service planning starts at $3,800.</p>
       <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
         <a class="btn btn-gold" href="https://calendar.app.google/UnGfKjuPwEZWKgZv5">Book a free 20 minute call</a>
         <a class="btn btn-light" href="/pricing">See prices</a>
@@ -803,7 +781,7 @@ document.addEventListener('click',function(e){
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="nav-logo" href="/">Higher <span>Love</span> Event Co.</a>
-        <p>A wedding planning formula for couples who are happy to hand off the reins. Transparent pricing, pre-curated decor, everything taken care of.</p>
+        <p>A wedding planning formula for couples who are happy to hand off the reins. Transparent pricing, custom decor design, everything taken care of.</p>
         <span class="foot-sig">Hire love. Higher love.</span>
       </div>
       <div class="foot-col">
