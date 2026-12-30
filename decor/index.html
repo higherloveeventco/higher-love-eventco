@@ -206,14 +206,14 @@ nav{position:sticky;top:0;z-index:100;background:var(--cream);border-bottom:0.5p
     "@type": "OfferCatalog",
     "name": "Decor Collections",
     "itemListElement": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Midnight Romance"}, "price": "370", "priceCurrency": "USD", "description": "Per table. Black linen, deep purple, and gold."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Garden Party"}, "price": "350", "priceCurrency": "USD", "description": "Per table. White linen, soft green, and rattan."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Warm Bohemian"}, "price": "350", "priceCurrency": "USD", "description": "Per table. Olive, copper, and amber."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Refined Rustic"}, "price": "360", "priceCurrency": "USD", "description": "Per table. White linen, moss, and warm wood."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Soft & Simple"}, "price": "300", "priceCurrency": "USD", "description": "Per table. Ivory and white, pared back."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "First Blush"}, "price": "350", "priceCurrency": "USD", "description": "Per table. Ivory and blush with whitewashed wood."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Modern Vineyard"}, "price": "395", "priceCurrency": "USD", "description": "Per table. Soft green velvet, dark rattan, and magenta tapers."},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fresh & Minimal"}, "price": "330", "priceCurrency": "USD", "description": "Per table. White, silver, and a touch of green."}
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Midnight Romance"}, "price": "370", "priceCurrency": "USD", "description": "Estimated price per table. Black linen, deep purple, and gold."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Garden Party"}, "price": "350", "priceCurrency": "USD", "description": "Estimated price per table. White linen, soft green, and rattan."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Warm Bohemian"}, "price": "350", "priceCurrency": "USD", "description": "Estimated price per table. Olive, copper, and amber."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Refined Rustic"}, "price": "360", "priceCurrency": "USD", "description": "Estimated price per table. White linen, moss, and warm wood."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Soft & Simple"}, "price": "300", "priceCurrency": "USD", "description": "Estimated price per table. Ivory and white, pared back."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "First Blush"}, "price": "350", "priceCurrency": "USD", "description": "Estimated price per table. Ivory and blush with whitewashed wood."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Modern Vineyard"}, "price": "395", "priceCurrency": "USD", "description": "Estimated price per table. Soft green velvet, dark rattan, and magenta tapers."},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fresh & Minimal"}, "price": "330", "priceCurrency": "USD", "description": "Estimated price per table. White, silver, and a touch of green."}
     ]
   }
 }
@@ -241,6 +241,9 @@ document.addEventListener('click',function(e){
 .card-custom .card-body{flex:0 0 auto;}
 @media(max-width:960px){.cards{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:640px){.cards{grid-template-columns:1fr;}}
+.card-footer{gap:12px;}
+.card-look{white-space:nowrap;}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr);}.card-footer{gap:8px;}.card-price,.card-look{letter-spacing:.03em;}}
 </style>
 </head>
 <body>
@@ -336,7 +339,7 @@ document.addEventListener('click',function(e){
       <div class="path">
         <span class="path-label">Ready to go</span>
         <h3>Choose a collection as is</h3>
-        <p>Every piece is already chosen and priced. You make one decision, and your decor is done.</p>
+        <p>Every piece is already chosen. You make one decision, and your decor is done.</p>
       </div>
     </div>
   </div>
@@ -378,7 +381,7 @@ document.addEventListener('click',function(e){
   <div class="wrap">
     <div class="collections-head">
       <h2>The Curated Collections</h2>
-      <p class="lede">Use one as it is, or as a starting point. Each price covers a full table: linens, place settings, florals, and candles. Delivery is separate, about $500, and finalized once your location is confirmed. Guest tables are styled with bud vases. The larger centerpieces shown can be added for a head or welcome table at an additional cost.</p>
+      <p class="lede">Use one as it is, or as a starting point. Prices are estimates for a full table (linens, place settings, florals, and candles), since rental and floral costs can change. Delivery is separate, about $500, and finalized once your location is confirmed. Guest tables have bud vases. The larger centerpieces shown are an <span style="white-space:nowrap">add-on</span>.</p>
       <p style="text-align:center;margin:0 auto 2.5rem;"><a href="https://canva.link/wf89umbvmpa8yaa" target="_blank" rel="noopener" class="lookbook-link">View the full lookbook &#8599;</a></p>
     </div>
     <div class="cards">
@@ -390,7 +393,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Midnight Romance</div>
           <div class="card-tag">Black linen, deep purple, and gold. Candlelit and dramatic.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$370</b></div>
+            <div class="card-price">Estimated per table<b>$370</b></div>
             <a class="card-look" href="https://canva.link/w0ocoveub7fbfn7" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -403,7 +406,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Garden Party</div>
           <div class="card-tag">White linen, soft green, and rattan. Fresh and sunlit.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$350</b></div>
+            <div class="card-price">Estimated per table<b>$350</b></div>
             <a class="card-look" href="https://canva.link/bfl6m7gst7yhkqr" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -416,7 +419,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Warm Bohemian</div>
           <div class="card-tag">Olive, copper, and amber. Earthy and warm.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$350</b></div>
+            <div class="card-price">Estimated per table<b>$350</b></div>
             <a class="card-look" href="https://canva.link/prhsbn2dxn4iv4j" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -429,7 +432,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Refined Rustic</div>
           <div class="card-tag">White linen, moss, and warm wood. Organic and grounded.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$360</b></div>
+            <div class="card-price">Estimated per table<b>$360</b></div>
             <a class="card-look" href="https://canva.link/p418a4qvjkrxi5j" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -442,7 +445,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Soft &amp; Simple</div>
           <div class="card-tag">Ivory and white, pared back. Understated and serene.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$300</b></div>
+            <div class="card-price">Estimated per table<b>$300</b></div>
             <a class="card-look" href="https://canva.link/uz7decdgr9irde3" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -455,7 +458,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">First Blush</div>
           <div class="card-tag">Ivory and blush with whitewashed wood. Soft and romantic.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$350</b></div>
+            <div class="card-price">Estimated per table<b>$350</b></div>
             <a class="card-look" href="https://canva.link/wb7jib75omfuo01" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -468,7 +471,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Modern Vineyard</div>
           <div class="card-tag">Soft green velvet, dark rattan, and magenta tapers. Lush and vivid.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$395</b></div>
+            <div class="card-price">Estimated per table<b>$395</b></div>
             <a class="card-look" href="https://canva.link/63o9v3eytfsurpf" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
@@ -481,7 +484,7 @@ document.addEventListener('click',function(e){
           <div class="card-name">Fresh &amp; Minimal</div>
           <div class="card-tag">White, silver, and a touch of green. Crisp and clean.</div>
           <div class="card-footer">
-            <div class="card-price">Per table<b>$330</b></div>
+            <div class="card-price">Estimated per table<b>$330</b></div>
             <a class="card-look" href="https://canva.link/8ek7ct6n8bbciu8" target="_blank" rel="noopener">View the full look &#8599;</a>
           </div>
         </div>
