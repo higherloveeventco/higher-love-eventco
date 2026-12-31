@@ -27,9 +27,7 @@
     },
     { "source": "/book", "destination": "/reserve", "permanent": true },
     { "source": "/book/:path*", "destination": "/reserve", "permanent": true },
-    { "source": "/st-johns-weddings", "destination": "/", "permanent": false },
-    { "source": "/stjohnsweddings", "destination": "/", "permanent": false },
-    { "source": "/stjohnsweddings/:path*", "destination": "/", "permanent": false },
+    { "source": "/st-johns-weddings", "destination": "/stjohnsweddings", "permanent": true },
     { "source": "/st-johns-inn", "destination": "/", "permanent": true },
     { "source": "/decor-packages", "destination": "/decor", "permanent": true }
   ]
